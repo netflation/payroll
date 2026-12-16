@@ -1,0 +1,143 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://netflation.com/contracts/tariff/1",
+ "title": "Netflation tariff area, version 1",
+ "description": "One pay-scale area of a collective agreement (so far the TVöD: Bund, VKA, SuE, P) with every pay table in force from March 2024 on, the regular weekly hours, the step rules (Stufenlaufzeiten) and the Jahressonderzahlung rates by year. Each fact names its primary source: the id of a published document (a collective agreement or its amendment) and the page of its PDF. Amounts and rates are decimal strings. The generator of GeneratedTariffs.kt checks everything this schema cannot say (dates without gaps or overlaps, every group in every table, every source present).",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["schema", "area", "name", "title", "reviewStatus", "coveredUntil", "steps", "groups", "sectors", "weeklyHours", "stepRules", "stepRulesMonth", "rounding", "jahressonderzahlung", "tables"],
+ "properties": {
+  "schema": {"const": "netflation.payroll.tariff/1"},
+  "area": {"description": "Stable id of the area; the file is named after it.", "enum": ["tvoed-bund", "tvoed-vka", "tvoed-sue", "tvoed-p"]},
+  "name": {"description": "Short name for screens (TVöD Bund, TVöD VKA, TVöD-SuE, TVöD-P).", "type": "string"},
+  "title": {"description": "Which Anlage of the agreement the tables are and whom they cover.", "type": "string"},
+  "reviewStatus": {"description": "reviewed only after a person other than the author checked the file against the sources.", "enum": ["unreviewed", "reviewed"]},
+  "coveredUntil": {
+   "description": "The last day the data is known to hold: the earliest day the parties can terminate the tables. The last table has no end date in its source (it stays in force until replaced), but a new round usually changes it retroactively, so the engine refuses later months instead of assuming the old table.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["until", "source"],
+   "properties": {"until": {"$ref": "#/$defs/date"}, "source": {"$ref": "#/$defs/source"}}
+  },
+  "steps": {"description": "The Stufen of every table, in order.", "type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 6}},
+  "groups": {"description": "Every Entgeltgruppe of the area in the order of the Entgeltordnung (lowest first), labelled as printed (E 9c, S 8b, P 8). Groups the agreement marks as not occupied (nicht besetzt) and the transitional groups of the TVÜ (E 2Ü, E 15Ü) are not listed.", "type": "array", "items": {"$ref": "#/$defs/group"}},
+  "sectors": {"description": "The Jahressonderzahlung sectors that differ in this area: general (BT-V and the other special parts) and hospital-care (BT-K and BT-B). Empty when every sector pays the same.", "type": "array", "items": {"enum": ["general", "hospital-care"]}},
+  "weeklyHours": {
+   "description": "Regular weekly hours of a full-time employee (§ 6 Abs. 1 TVöD) by period and Tarifgebiet.",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["validFrom", "validTo", "tarifgebiet", "hours", "sources"],
+    "properties": {
+     "validFrom": {"$ref": "#/$defs/date"},
+     "validTo": {"$ref": "#/$defs/dateOrNull"},
+     "tarifgebiet": {"enum": ["all", "west", "east"]},
+     "hours": {"$ref": "#/$defs/decimal"},
+     "sources": {"$ref": "#/$defs/sources"}
+    }
+   }
+  },
+  "stepRules": {
+   "description": "Stufenlaufzeiten: for a set of groups and a period, the step a new employee without experience starts in and the years in the previous step after which each step is reached (§ 16 TVöD and the special rules of SuE and P). Performance-based shortening or extension (§ 17 Abs. 2) is not modelled.",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["validFrom", "validTo", "groups", "entryStep", "yearsInPreviousStep", "sources"],
+    "properties": {
+     "validFrom": {"$ref": "#/$defs/date"},
+     "validTo": {"$ref": "#/$defs/dateOrNull"},
+     "groups": {"type": "array", "items": {"$ref": "#/$defs/group"}},
+     "entryStep": {"type": "integer", "minimum": 1, "maximum": 6},
+     "yearsInPreviousStep": {"description": "Step (as a string key) -> whole years in the step before it.", "type": "object"},
+     "sources": {"$ref": "#/$defs/sources"}
+    }
+   }
+  },
+  "stepRulesMonth": {"description": "Where the agreement says that the new step is paid from the first day of the month in which it is reached (§ 17 Abs. 1 TVöD).", "$ref": "#/$defs/source"},
+  "rounding": {"description": "Where the agreement says how amounts are rounded (§ 24 Abs. 4 TVöD: half a cent up, each component separately).", "$ref": "#/$defs/source"},
+  "jahressonderzahlung": {
+   "description": "§ 20 TVöD: the rate of the Jahressonderzahlung by calendar year, sector and group band, and the factors of the Tarifgebiet Ost.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["rules", "east"],
+   "properties": {
+    "rules": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fromYear", "toYear", "sector", "bands", "sources"],
+      "properties": {
+       "fromYear": {"type": "integer", "minimum": 2019, "maximum": 2100},
+       "toYear": {"type": ["integer", "null"], "minimum": 2019, "maximum": 2100},
+       "sector": {"enum": ["all", "general", "hospital-care"]},
+       "bands": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": ["groups", "rate"],
+         "properties": {"groups": {"type": "array", "items": {"$ref": "#/$defs/group"}}, "rate": {"$ref": "#/$defs/fraction"}}
+        }
+       },
+       "sources": {"$ref": "#/$defs/sources"}
+      }
+     }
+    },
+    "east": {
+     "description": "Tarifgebiet Ost: the rate is multiplied by factor in that year, for the listed groups or (groups null) for all.",
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["year", "factor", "groups", "sources"],
+      "properties": {
+       "year": {"type": "integer", "minimum": 2019, "maximum": 2100},
+       "factor": {"$ref": "#/$defs/fraction"},
+       "groups": {"oneOf": [{"type": "null"}, {"type": "array", "items": {"$ref": "#/$defs/group"}}]},
+       "sources": {"$ref": "#/$defs/sources"}
+      }
+     }
+    }
+   }
+  },
+  "tables": {
+   "description": "The pay tables in date order, without gaps. cells maps every group of the area to its six monthly amounts (Stufe 1 to 6) in EUR; null is a cell the table leaves empty (E 1 Stufe 1, P 7 to P 16 Stufe 1).",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "validFrom", "validTo", "source", "cells"],
+    "properties": {
+     "id": {"type": "string", "pattern": "^tvoed-(bund|vka|sue|p)-[0-9]{4}-(0[1-9]|1[0-2])$"},
+     "validFrom": {"$ref": "#/$defs/date"},
+     "validTo": {"$ref": "#/$defs/dateOrNull"},
+     "source": {"$ref": "#/$defs/source"},
+     "agreeingSources": {"description": "Other prints of the same table by a party that were found identical, cell for cell.", "$ref": "#/$defs/sources"},
+     "cells": {"type": "object"}
+    }
+   }
+  }
+ },
+ "$defs": {
+  "date": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"},
+  "dateOrNull": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/date"}]},
+  "decimal": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+  "fraction": {"description": "A rate as a fraction: 0.8451 is 84.51 %.", "type": "string", "pattern": "^(0\\.[0-9]{1,6}|1)$"},
+  "group": {"type": "string", "pattern": "^(E [1-9][0-9]?[abc]?|S [1-9][0-9]?[ab]?|P [1-9][0-9]?)$"},
+  "source": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["id", "page"],
+   "properties": {
+    "id": {"description": "The id of a published document; GeneratedTariffs.kt lists each with its title, date and address.", "type": "string", "pattern": "^(vka|bmi)-[a-z0-9-]+$"},
+    "page": {"description": "Page of the archived PDF (1 is the first page of the file, not the printed page number).", "type": "integer", "minimum": 1},
+    "heading": {"description": "The table's heading as printed, for finding it.", "type": "string"},
+    "clause": {"description": "The provision, as cited.", "type": "string"}
+   }
+  },
+  "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}}
+ }
+}

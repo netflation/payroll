@@ -1,0 +1,68 @@
+{
+ "$comment": "German consumer-price inflation (Verbraucherpreisindex, change on the previous year) for the Kaufkraft reference line. Rates are decimal strings: 0.022 means 2.2 %. 'annual' holds the final annual rates (Jahresdurchschnitt). 'yearToDate' holds the published monthly rates (Veränderung zum Vorjahresmonat) of the year after the last final one; The engine averages them into that year's rate.",
+ "schema": "netflation.payroll.inflation/2",
+ "source": {
+  "name": "Statistisches Bundesamt (Destatis), Verbraucherpreisindex für Deutschland, GENESIS-Online",
+  "url": "https://genesis.destatis.de/datenbank/online/table/61111-0002",
+  "tables": [
+   "61111-0001",
+   "61111-0002"
+  ],
+  "retrieved": "2026-12-15",
+  "provenance": "genesis-online",
+  "note": "Read from the GENESIS-Online tables 61111-0001 and 61111-0002 and cross-checked against https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Tabellen/Verbraucherpreise-12Kategorien.html. Starts in 1992. Years after the last entry are not forecast."
+ },
+ "reviewStatus": "reviewed",
+ "annual": {
+  "1992": "0.050",
+  "1993": "0.045",
+  "1994": "0.027",
+  "1995": "0.019",
+  "1996": "0.014",
+  "1997": "0.019",
+  "1998": "0.008",
+  "1999": "0.007",
+  "2000": "0.013",
+  "2001": "0.020",
+  "2002": "0.014",
+  "2003": "0.010",
+  "2004": "0.016",
+  "2005": "0.016",
+  "2006": "0.016",
+  "2007": "0.023",
+  "2008": "0.026",
+  "2009": "0.003",
+  "2010": "0.010",
+  "2011": "0.022",
+  "2012": "0.019",
+  "2013": "0.015",
+  "2014": "0.010",
+  "2015": "0.005",
+  "2016": "0.005",
+  "2017": "0.015",
+  "2018": "0.018",
+  "2019": "0.014",
+  "2020": "0.005",
+  "2021": "0.031",
+  "2022": "0.069",
+  "2023": "0.059",
+  "2024": "0.022",
+  "2025": "0.022"
+ },
+ "yearToDate": {
+  "year": 2026,
+  "monthly": {
+   "01": "0.021",
+   "02": "0.019",
+   "03": "0.027",
+   "04": "0.029",
+   "05": "0.026",
+   "06": "0.023",
+   "07": "0.028",
+   "08": "0.029",
+   "09": "0.033",
+   "10": "0.028",
+   "11": "0.026"
+  }
+ }
+}

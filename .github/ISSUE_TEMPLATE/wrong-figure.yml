@@ -1,0 +1,56 @@
+name: Report a wrong figure
+description: A result that differs from the law, the BMF or an official table
+title: "Wrong figure: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything you write here is public.** Never post a real payslip, a name, a tax ID, an insurance number or
+        anything else that identifies a person. Use made-up inputs that show the same difference.
+
+        This repository is published as it is: no reply is promised, and no outside code is merged (CONTRIBUTING.md).
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: The inputs below are made up and identify no one.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Engine version
+      description: "`engineVersion` in the result, or the npm package's version"
+      placeholder: "0.10.0"
+    validations:
+      required: true
+  - type: input
+    id: month
+    attributes:
+      label: Month
+      description: The month calculated, as YYYY-MM
+      placeholder: "2026-01"
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Input
+      description: The input document, or the values that matter (tax class, gross, state, church, children, insurance)
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the engine returns
+      description: The figure that is wrong, and the field it is in
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and its source
+      description: "The figure and where it comes from: the law, the BMF's calculator, an official table. A link if there is one."
+    validations:
+      required: true

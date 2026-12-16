@@ -1,0 +1,58 @@
+{
+ "schema": "netflation.payroll.zusatzversorgung-kasse/1",
+ "id": "vbl-west",
+ "name": "Versorgungsanstalt des Bundes und der Länder, Abrechnungsverband West",
+ "shortName": "VBL West",
+ "region": "WEST",
+ "oracleId": "VBL",
+ "svevAddition": true,
+ "description": "Bund, Länder and members of the VKA insured with the VBL whose pay follows the Tarifgebiet West. Umlage only: the employee's 1.81 % is the Umlage-Beitrag of 1.41 % plus the extra 0.4 % (§ 37 (1) ATV), withheld from taxed pay; the employer's Umlage is tax-free under § 3 Nr. 56 EStG, then flat-taxed by the employer up to 92.03 EUR a month (§ 37 (2) ATV).",
+ "review": {
+  "status": "self-reviewed",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "periods": [
+  {
+   "from": "2025-01",
+   "to": "2025-12",
+   "employerUmlage": "0.0549",
+   "employeeUmlage": "0.0181",
+   "employerCapital": "0",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "92.03",
+   "sources": [
+    "lff-zv-2025-2026",
+    "vbl-rechengroessen-2025-west"
+   ]
+  },
+  {
+   "from": "2026-01",
+   "to": "2026-12",
+   "employerUmlage": "0.0549",
+   "employeeUmlage": "0.0181",
+   "employerCapital": "0",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "92.03",
+   "sources": [
+    "lff-zv-2025-2026",
+    "vbl-rechengroessen-2026-west"
+   ]
+  },
+  {
+   "from": "2027-01",
+   "to": "2027-12",
+   "employerUmlage": "0.0549",
+   "employeeUmlage": "0.0181",
+   "employerCapital": "0",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "92.03",
+   "sources": [
+    "lff-zv-2026-2027",
+    "vbl-rechengroessen-2027-west"
+   ]
+  }
+ ]
+}

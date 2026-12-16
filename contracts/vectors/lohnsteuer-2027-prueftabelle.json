@@ -1,0 +1,8012 @@
+{
+ "schema": "netflation.payroll.vectors/1",
+ "kind": "lohnsteuer-pap",
+ "year": 2027,
+ "provenance": {
+  "tier": "bmf-draft-prueftabelle",
+  "source": "The Prüftabelle at the end of Anlage 1 of the BMF letter that publishes this program (the draft)",
+  "program": "Lohnsteuer2027.xml",
+  "papSha256": "abd40b42da9ea270691cf7f1b72c4a33d23ffc6d2a042c379b23e1ef80fda1bd",
+  "note": "Annual Lohnsteuer (LZZ 1) for tax classes I to VI as the BMF's own table states it, for an employee insured in every branch and for one insured in none. Whole euros in the table, cents here. The program the table is run with is Netflation's build of the BMF's draft, not a BMF program (README, \"2027, counted apart\")."
+ },
+ "vectors": [
+  {
+   "id": "pt2027-allgemeine-005000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-005000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-005000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-005000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-005000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "34200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-005000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "55600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-007500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-007500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-007500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-007500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-007500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "61600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-007500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "83500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-010000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-010000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-010000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-010000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-010000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "89000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-010000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "111300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-012500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-012500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-012500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-012500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-012500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "116400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-012500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "139200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-015000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-015000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-015000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-015000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-015000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "143700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-015000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "167000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-017500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-017500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-017500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-017500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-017500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "174300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-017500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "194800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-020000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "29600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-020000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-020000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-020000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "29600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-020000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "207600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-020000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "269100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-022500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "68300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-022500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-022500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-022500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "68300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-022500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "291100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-022500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "352600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-025000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "114300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-025000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "28600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-025000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-025000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "114300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-025000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "374600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-025000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "436200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-027500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "163100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-027500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "67600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-027500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-027500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "163100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-027500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "458100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-027500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "519700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-030000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "213200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-030000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "114000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-030000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-030000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "213200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-030000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "541700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-030000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "603200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-032500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "264700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-032500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "163300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-032500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-032500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "264700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-032500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "625200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-032500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "686700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-035000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "317500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-035000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "214000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-035000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "18200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-035000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "317500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-035000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "708700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-035000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "763000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-037500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "371700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-037500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "266100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-037500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "50200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-037500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "371700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-037500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "782200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-037500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "837600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-040000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "427200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-040000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "319600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-040000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "86000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-040000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "427200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-040000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "857600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-040000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "915200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-042500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "484000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-042500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "374400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-042500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "125600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-042500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "484000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-042500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "936000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-042500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "995200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-045000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "542300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-045000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "430600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-045000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "169000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-045000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "542300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-045000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1016600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-045000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1077900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-047500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "601900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-047500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "488200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-047500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "216000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-047500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "601900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-047500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1099800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-047500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1161400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-050000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "662800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-050000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "547300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-050000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "264200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-050000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "662800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-050000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1183400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-050000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1244900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-052500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "725000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-052500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "607600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-052500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "313200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-052500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "725000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-052500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1266900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-052500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1328400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-055000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "788700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-055000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "669400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-055000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "362800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-055000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "788700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-055000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1350400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-055000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1412000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-057500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "853700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-057500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "732500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-057500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "413000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-057500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "853700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-057500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1433900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-057500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1495500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-060000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "920000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-060000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "797000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-060000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "464000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-060000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "920000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-060000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1517500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-060000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1579100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-062500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "987600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-062500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "862900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-062500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "515600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-062500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "987600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-062500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1601000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-062500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1662500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-065000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1056700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-065000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "930200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-065000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "568000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-065000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1056700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-065000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1684500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-065000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1746100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-067500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1127100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-067500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "998800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-067500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "621000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-067500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1127100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-067500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1768100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-067500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1829600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-070000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1198800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-070000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1068900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-070000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "674600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-070000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1198800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-070000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1851600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-070000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1913200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-072500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1271800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-072500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1140300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-072500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "729000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-072500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1271800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-072500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1935100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-072500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1996700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-075000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1346300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-075000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1213100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-075000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "784000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-075000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1346300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-075000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2018600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-075000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2080200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-077500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1426300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-077500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1291100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-077500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "842800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-077500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1426300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-077500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2106800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-077500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2168400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-080000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1514500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-080000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1376500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-080000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "907200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-080000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1514500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-080000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2202100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-080000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2263700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-082500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1604400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-082500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1463600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-082500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "972400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-082500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1604400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-082500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2297300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-082500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2358900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-085000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1696000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-085000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1552500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-085000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1038400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-085000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1696000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-085000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2392600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-085000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2454100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-087500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1789400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-087500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1643100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-087500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1105400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-087500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1789400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-087500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2487800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-087500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2549300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-090000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1884400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-090000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1735500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-090000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1173400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-090000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1884400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-090000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2583000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-090000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2644600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-092500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1979600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-092500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1829700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-092500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1242000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-092500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1979600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-092500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2678200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-092500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2739800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-095000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2074900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-095000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1924900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-095000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1311600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-095000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2074900"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-095000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2773500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-095000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2835100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-097500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2170100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-097500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2020100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-097500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1382200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-097500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2170100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-097500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2868700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-097500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2930300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-100000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2265300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-100000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2115300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-100000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1453600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-100000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2265300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-100000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2964000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-100000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3025500"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-102500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2360600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-102500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10250000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2210600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-102500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1525800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-102500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2360600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-102500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3059200"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-102500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10250000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3120700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-105000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2455800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-105000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10500000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2305800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-105000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1599000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-105000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2455800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-105000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3154400"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-105000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10500000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3216000"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-107500-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2556100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-107500-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10750000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2406100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-107500-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1676800"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-107500-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2556100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-107500-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3254700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-107500-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10750000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3316300"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-110000-1",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "11000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2661100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-110000-2",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "11000000",
+    "PVZ": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2511100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-110000-3",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "11000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "1759600"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-110000-4",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "11000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "2661100"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-110000-5",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "11000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3359700"
+   }
+  },
+  {
+   "id": "pt2027-allgemeine-110000-6",
+   "inputs": {
+    "ALV": "0",
+    "KRV": "0",
+    "PKV": "0",
+    "KVZ": "2.90",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "11000000",
+    "PVZ": "1"
+   },
+   "outputs": {
+    "LSTLZZ": "3421300"
+   }
+  },
+  {
+   "id": "pt2027-besondere-005000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-005000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-005000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-005000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-005000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-005000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "70000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-007500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-007500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-007500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-007500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-007500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "34000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-007500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "105000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-010000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-010000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-010000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-010000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-010000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "69000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-010000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "140000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-012500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-012500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-012500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-012500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-012500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "104000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-012500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "175000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-015000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-015000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-015000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-015000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-015000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "139000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-015000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "230900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-017500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "1750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-017500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "1750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-017500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "1750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-017500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "1750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-017500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "1750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "174000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-017500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "1750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "335900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-020000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "38500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-020000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-020000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-020000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "38500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-020000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "228100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-020000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "440900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-022500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "90700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-022500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "8800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-022500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-022500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "90700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-022500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "333100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-022500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "545900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-025000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "151300"
+   }
+  },
+  {
+   "id": "pt2027-besondere-025000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "52700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-025000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-025000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "151300"
+   }
+  },
+  {
+   "id": "pt2027-besondere-025000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "438100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-025000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "650900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-027500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "2750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "214100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-027500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "2750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "108300"
+   }
+  },
+  {
+   "id": "pt2027-besondere-027500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "2750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-027500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "2750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "214100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-027500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "2750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "543100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-027500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "2750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "750400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-030000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "279100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-030000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "169700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-030000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-030000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "279100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-030000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "648100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-030000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "844000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-032500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "346100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-032500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "233100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-032500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "0"
+   }
+  },
+  {
+   "id": "pt2027-besondere-032500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "346100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-032500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "747800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-032500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "942200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-035000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "415400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-035000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "298700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-035000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "36400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-035000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "415400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-035000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "841600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-035000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1044600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-037500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "3750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "486700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-037500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "3750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "366400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-037500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "3750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "80000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-037500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "3750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "486700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-037500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "3750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "939600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-037500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "3750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1149400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-040000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "560200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-040000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "436300"
+   }
+  },
+  {
+   "id": "pt2027-besondere-040000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "129600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-040000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "560200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-040000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1041600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-040000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1254400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-042500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "635800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-042500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "508200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-042500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "185400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-042500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "635800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-042500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1146600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-042500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1359400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-045000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "713600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-045000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "582400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-045000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "245400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-045000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "713600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-045000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1251600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-045000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1464400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-047500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "4750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "793500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-047500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "4750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "658600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-047500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "4750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "306600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-047500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "4750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "793500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-047500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "4750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1356600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-047500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "4750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1569400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-050000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "875500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-050000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "737000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-050000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "369000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-050000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "875500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-050000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1461600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-050000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1674400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-052500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "959600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-052500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "817500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-052500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "432400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-052500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "959600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-052500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1566600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-052500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1779400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-055000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1045900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-055000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "900200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-055000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "497000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-055000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1045900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-055000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1671600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-055000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1884400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-057500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "5750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1134400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-057500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "5750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "985000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-057500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "5750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "562400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-057500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "5750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1134400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-057500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "5750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1776600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-057500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "5750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "1989400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-060000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1224900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-060000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1071900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-060000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "629200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-060000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1224900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-060000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1881600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-060000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2094400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-062500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1317600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-062500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1160900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-062500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "696800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-062500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1317600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-062500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1986600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-062500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2199400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-065000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1412400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-065000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1252100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-065000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "765600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-065000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1412400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-065000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2091600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-065000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2304400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-067500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "6750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1509400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-067500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "6750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1345500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-067500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "6750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "835400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-067500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "6750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1509400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-067500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "6750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2196600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-067500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "6750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2409400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-070000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1608500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-070000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1440900"
+   }
+  },
+  {
+   "id": "pt2027-besondere-070000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "906200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-070000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1608500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-070000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2301600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-070000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2514400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-072500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1709700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-072500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1538500"
+   }
+  },
+  {
+   "id": "pt2027-besondere-072500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "978200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-072500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1709700"
+   }
+  },
+  {
+   "id": "pt2027-besondere-072500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2406600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-072500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2619400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-075000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1813100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-075000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1638200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-075000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1051200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-075000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1813100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-075000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2511600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-075000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2724400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-077500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "7750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1918000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-077500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "7750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1740100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-077500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "7750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1125400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-077500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "7750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1918000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-077500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "7750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2616600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-077500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "7750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2829400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-080000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2023000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-080000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1844100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-080000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1200400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-080000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2023000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-080000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2721600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-080000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "2934400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-082500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2128000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-082500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "1949100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-082500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1276800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-082500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2128000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-082500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2826600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-082500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3039400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-085000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2233000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-085000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2054100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-085000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1354000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-085000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2233000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-085000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2931600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-085000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3144400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-087500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "8750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2338000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-087500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "8750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2159100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-087500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "8750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1432400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-087500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "8750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2338000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-087500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "8750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3036600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-087500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "8750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3249400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-090000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2443000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-090000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2264100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-090000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1511800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-090000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2443000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-090000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3141600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-090000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3354400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-092500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2548000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-092500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2369100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-092500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1592200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-092500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2548000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-092500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3246600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-092500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3459400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-095000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2653000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-095000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2474100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-095000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1673800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-095000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2653000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-095000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3351600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-095000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3564400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-097500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "9750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2758000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-097500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "9750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2579100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-097500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "9750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1756400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-097500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "9750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2758000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-097500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "9750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3456600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-097500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "9750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3669400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-100000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2863000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-100000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2684100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-100000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1840200"
+   }
+  },
+  {
+   "id": "pt2027-besondere-100000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2863000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-100000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3561600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-100000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3774400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-102500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2968000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-102500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2789100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-102500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10250000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "1925000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-102500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2968000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-102500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10250000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3666600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-102500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10250000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3879400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-105000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3073000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-105000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2894100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-105000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10500000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "2010800"
+   }
+  },
+  {
+   "id": "pt2027-besondere-105000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3073000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-105000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10500000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3771600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-105000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10500000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "3984400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-107500-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "10750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3178000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-107500-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "10750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "2999100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-107500-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "10750000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "2097600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-107500-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "10750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3178000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-107500-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "10750000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3876600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-107500-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "10750000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "4089400"
+   }
+  },
+  {
+   "id": "pt2027-besondere-110000-1",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "1",
+    "RE4": "11000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3283000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-110000-2",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "2",
+    "RE4": "11000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3104100"
+   }
+  },
+  {
+   "id": "pt2027-besondere-110000-3",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "3",
+    "RE4": "11000000",
+    "PKPV": "50000"
+   },
+   "outputs": {
+    "LSTLZZ": "2185600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-110000-4",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "4",
+    "RE4": "11000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3283000"
+   }
+  },
+  {
+   "id": "pt2027-besondere-110000-5",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "5",
+    "RE4": "11000000",
+    "PKPV": "30000"
+   },
+   "outputs": {
+    "LSTLZZ": "3981600"
+   }
+  },
+  {
+   "id": "pt2027-besondere-110000-6",
+   "inputs": {
+    "ALV": "1",
+    "KRV": "1",
+    "PKV": "1",
+    "LZZ": "1",
+    "STKL": "6",
+    "RE4": "11000000",
+    "PKPV": "0"
+   },
+   "outputs": {
+    "LSTLZZ": "4194400"
+   }
+  }
+ ]
+}

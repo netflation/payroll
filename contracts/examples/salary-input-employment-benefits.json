@@ -1,0 +1,53 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-12",
+ "monthlyGross": "4200.00",
+ "taxClass": "I",
+ "bundesland": "NW",
+ "churchMember": false,
+ "childrenCount": 0,
+ "over23": true,
+ "zusatzbeitragTotal": "0.0269",
+ "employment": "STANDARD",
+ "special": "NONE",
+ "werkstudentHoursPerWeek": null,
+ "werkstudentDuringSemester": true,
+ "privateHealth": null,
+ "benefits": {
+  "companyCar": {
+   "listPrice": "45450.00",
+   "driveType": "ELECTRIC",
+   "distanceToWorkKm": 30,
+   "employeeContribution": "50.00",
+   "acquired": "2025-08"
+  },
+  "companyBike": {
+   "listPrice": "3000.00",
+   "salaryExtra": false,
+   "providedFrom": "2024-03"
+  },
+  "pensionContribution": "150.00",
+  "vwl": {
+   "total": "40.00",
+   "employer": "20.00"
+  },
+  "nonCashBenefit": null,
+  "netDeductions": "25.00",
+  "taxAllowanceAnnual": "1200.00"
+ },
+ "oneOffs": [
+  {
+   "amount": "1500.00",
+   "month": 6,
+   "distributed": false
+  },
+  {
+   "amount": "4200.00",
+   "month": 11,
+   "distributed": false
+  }
+ ],
+ "rechtskreis": "WEST",
+ "minijobPensionExempt": false,
+ "taxFactor": null
+}

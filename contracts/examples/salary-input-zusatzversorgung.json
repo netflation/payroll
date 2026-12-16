@@ -1,0 +1,36 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-06",
+ "monthlyGross": "4203.56",
+ "taxClass": "I",
+ "bundesland": "TH",
+ "churchMember": true,
+ "childrenCount": 0,
+ "over23": true,
+ "zusatzbeitragTotal": "0.029",
+ "employment": "STANDARD",
+ "special": "NONE",
+ "werkstudentHoursPerWeek": null,
+ "werkstudentDuringSemester": true,
+ "privateHealth": null,
+ "benefits": null,
+ "oneOffs": [
+  {
+   "amount": "3573.03",
+   "month": 11,
+   "distributed": false
+  },
+  {
+   "amount": "500.00",
+   "month": 3,
+   "distributed": false,
+   "zusatzversorgungspflichtig": false
+  }
+ ],
+ "rechtskreis": "OST",
+ "minijobPensionExempt": false,
+ "taxFactor": null,
+ "zusatzversorgung": {
+  "kasse": "vbl-ost"
+ }
+}

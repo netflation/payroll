@@ -1,0 +1,41 @@
+{
+ "schema": "netflation.payroll.salary-result/3",
+ "engineVersion": "0.1.0",
+ "rulesetId": "de-2026-01",
+ "grossMonthly": "4000.00",
+ "netMonthly": "2558.3",
+ "taxes": {
+  "lohnsteuer": "524.50",
+  "solidaritaetszuschlag": "0.00",
+  "kirchensteuer": "47.21",
+  "kirchensteuerBasis": "524.50",
+  "total": "571.71"
+ },
+ "social": {
+  "health": {
+   "amount": "350.00",
+   "nominalRate": "0.0875",
+   "ceilingReached": false,
+   "cappedSalary": null
+  },
+  "pension": {
+   "amount": "372.00",
+   "nominalRate": "0.093",
+   "ceilingReached": false,
+   "cappedSalary": null
+  },
+  "unemployment": {
+   "amount": "52.00",
+   "nominalRate": "0.013",
+   "ceilingReached": false,
+   "cappedSalary": null
+  },
+  "care": {
+   "amount": "96.00",
+   "nominalRate": "0.024",
+   "ceilingReached": false,
+   "cappedSalary": null
+  },
+  "total": "870.00"
+ }
+}

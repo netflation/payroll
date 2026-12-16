@@ -1,0 +1,16 @@
+{
+ "schema": "netflation.payroll.income-tax-input/1",
+ "year": 2026,
+ "joint": false,
+ "churchTaxRate": null,
+ "wages": {
+  "wages": "48000.00",
+  "extraordinaryWages": "50000.00",
+  "wageReplacement": "0.00",
+  "pensionContributions": "4464.00",
+  "healthContributions": "4200.00",
+  "careContributions": "1152.00",
+  "unemploymentContributions": "624.00",
+  "sickPayEntitlement": true
+ }
+}

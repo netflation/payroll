@@ -1,0 +1,25 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-05",
+ "monthlyGross": "1100.00",
+ "taxClass": "I",
+ "bundesland": "BE",
+ "churchMember": false,
+ "childrenCount": 0,
+ "over23": false,
+ "zusatzbeitragTotal": null,
+ "employment": "STANDARD",
+ "special": "WERKSTUDENT",
+ "werkstudentHoursPerWeek": 15,
+ "werkstudentDuringSemester": true,
+ "privateHealth": {
+  "healthPremium": "280.00",
+  "carePremium": "50.00",
+  "employerSubsidy": "0.00"
+ },
+ "benefits": null,
+ "oneOffs": [],
+ "rechtskreis": "WEST",
+ "minijobPensionExempt": false,
+ "taxFactor": null
+}

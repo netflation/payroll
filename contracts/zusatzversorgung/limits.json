@@ -1,0 +1,26 @@
+{
+ "schema": "netflation.payroll.zusatzversorgung-limits/1",
+ "description": "The statutory limits the Zusatzversorgung is taxed and charged under. Amounts follow from the ruleset's pension ceiling (West) where the law names a share of it.",
+ "taxFreeUmlageShareOfPensionBbg": [
+  {
+   "from": "2025-01",
+   "to": "2027-12",
+   "share": "0.04",
+   "source": "§ 3 Nr. 56 Satz 2 EStG: 4 % from 1 January 2025; vbl-rechengroessen-2025-west: 322.00 EUR, vbl-rechengroessen-2026-west: 338.00 EUR, vbl-rechengroessen-2027-west: 354.00 EUR a month"
+  }
+ ],
+ "flatTaxStatutoryAnnual": {
+  "amount": "1752.00",
+  "source": "§ 40b (2) Satz 1 EStG (estg-par40b-current)"
+ },
+ "flatTaxRate": {
+  "rate": "0.20",
+  "source": "§ 40b (1) EStG; the employer bears it (§ 40b (5) with § 40 (3) EStG; § 16 (2) ATV: \"Der Arbeitgeber hat die auf ihn entfallende Umlage ... pauschal zu versteuern\")"
+ },
+ "svevAddition": {
+  "cap": "100.00",
+  "share": "0.025",
+  "allowance": "13.30",
+  "source": "§ 1 (1) Satz 3 and 4 SvEV"
+ }
+}

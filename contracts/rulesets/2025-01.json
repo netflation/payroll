@@ -1,0 +1,72 @@
+{
+ "schema": "netflation.payroll.ruleset/1",
+ "id": "de-2025-01",
+ "year": 2025,
+ "validFromMonth": 1,
+ "status": "enacted",
+ "review": {
+  "status": "self-reviewed",
+  "reviewer": "Netflation, self-review (not an independent person)",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "pap": {
+  "programYear": 2025,
+  "program": "Lohnsteuer2025",
+  "source": "Lohnsteuer2025.xml (the BMF's PAP XML)",
+  "sha256": "878ea4a0a1e0bb7122e44b02fe7f2e1d70b605768a2b42ec84f895365f4fb7e1"
+ },
+ "social": {
+  "healthRate": "0.073",
+  "healthAdditionalRate": "0.0125",
+  "healthBbgAnnual": "66150",
+  "healthJaegAnnual": "73800",
+  "healthJaegSpecialAnnual": "66150",
+  "pensionRate": "0.093",
+  "pensionBbgAnnual": "96600",
+  "unemploymentRate": "0.013",
+  "careRate": "0.018",
+  "careChildlessRate": "0.006",
+  "careSachsenSurcharge": "0.005",
+  "careChildDiscountRate": "0.0025",
+  "careChildDiscountMaxChildren": "4",
+  "pensionAverageEarningsAnnual": "50493",
+  "healthReducedRate": "0.07",
+  "bezugsgroesseMonthly": "3745"
+ },
+ "sources": [
+  {
+   "what": "PAP (Lohnsteuer, Soli, VSP, church-tax basis)",
+   "url": "https://www.bmf-steuerrechner.de/interface/pseudocodes.xhtml"
+  },
+  {
+   "what": "Beitragsbemessungsgrenzen",
+   "url": "https://www.bmas.de/"
+  },
+  {
+   "what": "Average Zusatzbeitrag (total, employee pays half)",
+   "url": "https://www.gkv-spitzenverband.de/"
+  },
+  {
+   "what": "Care insurance rates",
+   "url": "https://www.bundesgesundheitsministerium.de/"
+  },
+  {
+   "what": "Vorlaeufiges Durchschnittsentgelt der Rentenversicherung (para 69 Abs. 2 Satz 1 Nr. 2 SGB VI), Sozialversicherungsrechengroessen-Verordnung 2025",
+   "url": "https://www.gesetze-im-internet.de/svbezgrv_2025/"
+  }
+ ],
+ "note": "Average Zusatzbeitrag 2.5% total; employee half 1.25%. Care insurance: employee rate is reduced by careChildDiscountRate per child from the 2nd to the 5th (max 4 discounts), SGB XI para 55(3) since 2023-07-01.",
+ "employment": {
+  "minijobThresholdMonthly": "556",
+  "minijobPensionMinBaseMonthly": "175",
+  "minijobEmployerPensionRate": "0.15",
+  "uebergangsbereichUpperMonthly": "2000",
+  "uebergangsbereichFactor": "0.6683",
+  "uebergangsbereichMethod": "twoBases",
+  "azubiSvExemptionMonthly": "325",
+  "bavTaxFreeShareOfPensionBbg": "0.08",
+  "bavSvFreeShareOfPensionBbg": "0.04",
+  "werkstudentWeeklyHoursLimit": "20"
+ },
+ "employmentNote": "Minijob limit = Geringfuegigkeitsgrenze (12 x Mindestlohn x 130 / 3). Uebergangsbereich factor F = 28 % / total social-insurance rate (BMAS). bAV shares: para 3 Nr. 63 EStG (8 %) and para 1 SvEV (4 %) of the pension ceiling. Not yet checked against primary sources. Minijob pension insurance (para 163 (8), para 168 (1) Nr. 1b SGB VI; Geringfügigkeits-Richtlinien): the employer pays 15 % of the pay, the employee the rest of the pension rate on at least 175 EUR a month (3.6 % of the pay), unless exempted on request."
+}

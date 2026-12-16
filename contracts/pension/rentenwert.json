@@ -1,0 +1,26 @@
+{
+ "schema": "netflation.payroll.rentenwert/1",
+ "note": "The aktueller Rentenwert (para 68 SGB VI): the monthly pension one Entgeltpunkt is worth, set each 1 July by the Rentenwertbestimmungsverordnung. From 1 July 2023 one value for the whole country (para 255a SGB VI); earlier years had a separate Rentenwert (Ost) and are not listed. Each value is read back from the ordinance.",
+ "values": [
+  {
+   "from": "2023-07-01",
+   "value": "37.60",
+   "source": "rwbestv-2023"
+  },
+  {
+   "from": "2024-07-01",
+   "value": "39.32",
+   "source": "rwbestv-2024"
+  },
+  {
+   "from": "2025-07-01",
+   "value": "40.79",
+   "source": "rwbestv-2025"
+  },
+  {
+   "from": "2026-07-01",
+   "value": "42.52",
+   "source": "rwbestv-2026"
+  }
+ ]
+}

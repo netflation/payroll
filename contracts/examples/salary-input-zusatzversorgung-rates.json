@@ -1,0 +1,38 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-06",
+ "monthlyGross": "4203.56",
+ "taxClass": "I",
+ "bundesland": "BW",
+ "churchMember": false,
+ "childrenCount": 0,
+ "over23": true,
+ "zusatzbeitragTotal": "0.029",
+ "employment": "STANDARD",
+ "special": "NONE",
+ "werkstudentHoursPerWeek": null,
+ "werkstudentDuringSemester": true,
+ "privateHealth": null,
+ "benefits": null,
+ "oneOffs": [
+  {
+   "amount": "3573.03",
+   "month": 11,
+   "distributed": false
+  }
+ ],
+ "rechtskreis": "WEST",
+ "minijobPensionExempt": false,
+ "taxFactor": null,
+ "zusatzversorgung": {
+  "rates": {
+   "employerUmlage": "0.0575",
+   "employeeUmlage": "0.0055",
+   "employerCapital": "0.0065",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "svevAddition": true
+  }
+ }
+}

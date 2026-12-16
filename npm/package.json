@@ -1,0 +1,63 @@
+{
+  "name": "@netflation/payroll",
+  "version": "0.10.0",
+  "description": "German gross-to-net payroll engine (Brutto-Netto): wage tax from the BMF's program, solidarity surcharge, church tax, social contributions, Wunschnetto and TVöD. JSON in and out, amounts as decimal strings.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/payroll.mjs",
+  "types": "./dist/payroll.d.mts",
+  "exports": {
+    ".": {
+      "types": "./dist/payroll.d.mts",
+      "default": "./dist/payroll.mjs"
+    },
+    "./tariff": {
+      "types": "./tariff.d.ts"
+    }
+  },
+  "files": [
+    "LICENSE",
+    "LICENSE-Apache-2.0.txt",
+    "NOTICE.md",
+    "README.md",
+    "dist",
+    "tariff.d.ts"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netflation/payroll.git",
+    "directory": "npm"
+  },
+  "scripts": {
+    "test": "node --test test"
+  },
+  "license": "MPL-2.0 AND Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Netflation (https://netflation.com)",
+  "homepage": "https://netflation.com",
+  "bugs": {
+    "url": "https://github.com/netflation/payroll/issues"
+  },
+  "keywords": [
+    "payroll",
+    "brutto-netto",
+    "brutto netto",
+    "lohnsteuer",
+    "lohnrechner",
+    "gehaltsrechner",
+    "wunschnetto",
+    "sozialversicherung",
+    "tvoed",
+    "germany",
+    "german",
+    "salary",
+    "net salary",
+    "income tax",
+    "bmf"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

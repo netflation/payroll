@@ -1,0 +1,12 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-06",
+ "monthlyGross": "4500.00",
+ "taxClass": "I",
+ "bundesland": "NW",
+ "privateHealth": {
+  "healthPremium": "420.00",
+  "carePremium": "80.00",
+  "basis": "BECAUSE_I_WANT"
+ }
+}

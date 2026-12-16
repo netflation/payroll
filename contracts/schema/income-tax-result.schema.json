@@ -1,0 +1,185 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://netflation.com/contracts/income-tax-result/1",
+ "title": "Netflation income tax estimate result, version 1",
+ "description": "The estimate of a year's income tax assessment: the year's income tax (whole euros), Solidaritätszuschlag and church tax with para 34 (1) EStG on the extraordinary income and the Progressionsvorbehalt of para 32b; the same without the extraordinary income; their difference (the tax on the extraordinary income with the Fünftelregelung); and, for comparison only, the extraordinary income at the full tariff. A result with preview true is computed on a proposed ruleset and must be labelled as a preview.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "engineVersion",
+  "rulesetId",
+  "year",
+  "preview",
+  "joint",
+  "fifthRule",
+  "taxableIncome",
+  "extraordinaryIncome",
+  "progressionIncome",
+  "zve",
+  "fromWages",
+  "assessed",
+  "withoutExtraordinary",
+  "extraordinaryShare",
+  "withoutFifthRule",
+  "specialRateRemaining",
+  "specialRateWithFifth"
+ ],
+ "properties": {
+  "schema": {
+   "const": "netflation.payroll.income-tax-result/1"
+  },
+  "engineVersion": {
+   "type": "string",
+   "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+  },
+  "rulesetId": {
+   "type": "string",
+   "pattern": "^de-[0-9]{4}-(0[1-9]|1[0-2])$"
+  },
+  "year": {
+   "type": "integer"
+  },
+  "preview": {
+   "type": "boolean"
+  },
+  "joint": {
+   "type": "boolean"
+  },
+  "fifthRule": {
+   "description": "NONE: no extraordinary income. REMAINING_INCOME: para 34 (1) Satz 2. NEGATIVE_REMAINDER: Satz 3 (the remaining income is negative).",
+   "enum": [
+    "NONE",
+    "REMAINING_INCOME",
+    "NEGATIVE_REMAINDER"
+   ]
+  },
+  "taxableIncome": {
+   "description": "The remaining income used (given, or derived from wages).",
+   "$ref": "#/$defs/signedMoney"
+  },
+  "extraordinaryIncome": {
+   "$ref": "#/$defs/money"
+  },
+  "progressionIncome": {
+   "$ref": "#/$defs/money"
+  },
+  "zve": {
+   "description": "The zu versteuerndes Einkommen: taxableIncome plus extraordinaryIncome.",
+   "$ref": "#/$defs/signedMoney"
+  },
+  "fromWages": {
+   "description": "How the incomes were derived from wages; null when the input gave them.",
+   "oneOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "pauschbetragOnWages",
+      "pauschbetragOnExtraordinary",
+      "pauschbetragOnReplacement",
+      "sonderausgabenPauschbetrag",
+      "pensionDeduction",
+      "basicDeduction",
+      "otherDeduction",
+      "vorsorgeDeduction"
+     ],
+     "properties": {
+      "pauschbetragOnWages": {
+       "$ref": "#/$defs/money"
+      },
+      "pauschbetragOnExtraordinary": {
+       "$ref": "#/$defs/money"
+      },
+      "pauschbetragOnReplacement": {
+       "$ref": "#/$defs/money"
+      },
+      "sonderausgabenPauschbetrag": {
+       "$ref": "#/$defs/money"
+      },
+      "pensionDeduction": {
+       "$ref": "#/$defs/money"
+      },
+      "basicDeduction": {
+       "$ref": "#/$defs/money"
+      },
+      "otherDeduction": {
+       "$ref": "#/$defs/money"
+      },
+      "vorsorgeDeduction": {
+       "$ref": "#/$defs/money"
+      }
+     }
+    }
+   ]
+  },
+  "assessed": {
+   "description": "The year's tax with para 34 (1).",
+   "$ref": "#/$defs/tax"
+  },
+  "withoutExtraordinary": {
+   "description": "The tax on the remaining income alone.",
+   "$ref": "#/$defs/tax"
+  },
+  "extraordinaryShare": {
+   "description": "assessed minus withoutExtraordinary: the tax on the extraordinary income with the Fünftelregelung.",
+   "$ref": "#/$defs/tax"
+  },
+  "withoutFifthRule": {
+   "description": "The year with the extraordinary income at the full tariff, for comparison only.",
+   "$ref": "#/$defs/tax"
+  },
+  "specialRateRemaining": {
+   "description": "The special rate of para 32b on the remaining income, a fraction cut to six decimals; null without one.",
+   "$ref": "#/$defs/rateOrNull"
+  },
+  "specialRateWithFifth": {
+   "description": "The special rate on the remaining income plus a fifth of the extraordinary income (Satz 3: on a fifth of the zvE); null without one.",
+   "$ref": "#/$defs/rateOrNull"
+  }
+ },
+ "$defs": {
+  "money": {
+   "type": "string",
+   "pattern": "^(0|[1-9][0-9]{0,9})\\.[0-9]{2}$"
+  },
+  "signedMoney": {
+   "type": "string",
+   "pattern": "^-?(0|[1-9][0-9]{0,9})\\.[0-9]{2}$"
+  },
+  "rateOrNull": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^0(\\.[0-9]{1,6})?$"
+  },
+  "tax": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "incomeTax",
+    "solidaritaetszuschlag",
+    "kirchensteuer",
+    "total"
+   ],
+   "properties": {
+    "incomeTax": {
+     "$ref": "#/$defs/signedMoney"
+    },
+    "solidaritaetszuschlag": {
+     "$ref": "#/$defs/signedMoney"
+    },
+    "kirchensteuer": {
+     "$ref": "#/$defs/signedMoney"
+    },
+    "total": {
+     "$ref": "#/$defs/signedMoney"
+    }
+   }
+  }
+ }
+}

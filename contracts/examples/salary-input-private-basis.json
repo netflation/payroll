@@ -1,0 +1,26 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-06",
+ "monthlyGross": "4500.00",
+ "taxClass": "I",
+ "bundesland": "NW",
+ "churchMember": false,
+ "childrenCount": 0,
+ "over23": true,
+ "zusatzbeitragTotal": null,
+ "employment": "STANDARD",
+ "special": "NONE",
+ "werkstudentHoursPerWeek": null,
+ "werkstudentDuringSemester": true,
+ "privateHealth": {
+  "healthPremium": "420.00",
+  "carePremium": "80.00",
+  "employerSubsidy": "250.00",
+  "basis": "AGE_55"
+ },
+ "benefits": null,
+ "oneOffs": [],
+ "rechtskreis": "WEST",
+ "minijobPensionExempt": false,
+ "taxFactor": null
+}

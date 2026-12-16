@@ -1,0 +1,55 @@
+{
+ "schema": "netflation.payroll.zusatzversorgung-kasse/1",
+ "id": "zvk-wiesbaden",
+ "name": "Zusatzversorgungskasse für die Gemeinden und Gemeindeverbände in Wiesbaden (KDZ), Abrechnungsverband I",
+ "shortName": "ZVK Wiesbaden",
+ "region": "WEST",
+ "oracleId": "ZVK-WI",
+ "svevAddition": true,
+ "description": "Municipal employers in parts of Hessen and Rheinland-Pfalz, Umlage financing with a Sanierungsgeld. The employer flat-taxes its Umlage up to 89.48 EUR a month (tariff-bound employers).",
+ "review": {
+  "status": "self-reviewed",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "periods": [
+  {
+   "from": "2025-01",
+   "to": "2025-12",
+   "employerUmlage": "0.0610",
+   "employeeUmlage": "0.0090",
+   "employerCapital": "0",
+   "employeeCapital": "0",
+   "employerLevy": "0.0140",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "zvk-wiesbaden-rechengroessen-2025"
+   ]
+  },
+  {
+   "from": "2026-01",
+   "to": "2026-12",
+   "employerUmlage": "0.0590",
+   "employeeUmlage": "0.0070",
+   "employerCapital": "0",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "zvk-wiesbaden-rechengroessen-2026"
+   ]
+  },
+  {
+   "from": "2027-01",
+   "to": "2027-12",
+   "employerUmlage": "0.0590",
+   "employeeUmlage": "0.0070",
+   "employerCapital": "0",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "zvk-wiesbaden-rechengroessen-2027"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "netflation.payroll.benefit-rules/1",
+ "note": "Taxable value of the private use of company cars and bicycles by acquisition period (para 6 (1) Nr. 4 EStG, para 52 EStG; BMF EStH 2023 H 6.12 and LStH 2023 Anhang 24 IV 4). Months are yyyymm. The fraction of the list price is applied first, the result is then rounded down to whole 100 EUR (BMF example: 35,326 EUR x 1/4 = 8,831.50 gives 8,800). The employee's monthly payment for the car (Nutzungsentgelt, R 8.1 (9) Nr. 4 LStR, BMF 3 March 2022 Rn. 52 to 56) lowers the value after the fraction, commute part included, down to zero, for tax and contributions (para 3 (1) Satz 3 and (2) SvEV), and is withheld from the net pay in full; that rule is code (BenefitRules), the evidence below holds its sources.",
+ "electricCar": {
+  "acquiredFrom": "201901",
+  "acquiredUntil": "203012",
+  "quarterAppliesFromPayrollYear": 2020,
+  "halfShare": "0.5",
+  "quarterShare": "0.25",
+  "listPriceLimits": [
+   {
+    "acquiredFrom": "201901",
+    "limit": "60000"
+   },
+   {
+    "acquiredFrom": "202401",
+    "limit": "70000"
+   },
+   {
+    "acquiredFrom": "202507",
+    "limit": "100000"
+   }
+  ]
+ },
+ "hybridCar": {
+  "acquiredFrom": "201901",
+  "acquiredUntil": "203012",
+  "share": "0.5"
+ },
+ "bike": {
+  "firstProvidedFrom": "201901",
+  "firstProvidedUntil": "203012",
+  "shareBefore": "1",
+  "shareIn2019": "0.5",
+  "shareFrom2020": "0.25",
+  "percentOfValue": "0.01"
+ }
+}

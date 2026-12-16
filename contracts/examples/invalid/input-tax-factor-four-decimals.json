@@ -1,0 +1,8 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-03",
+ "monthlyGross": "5200.00",
+ "taxClass": "IV",
+ "bundesland": "NW",
+ "taxFactor": "0.9125"
+}

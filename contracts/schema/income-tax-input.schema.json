@@ -1,0 +1,99 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://netflation.com/contracts/income-tax-input/1",
+ "title": "Netflation income tax estimate input, version 1",
+ "description": "What the estimate of a year's income tax assessment (IncomeTaxEstimate) is computed from: either the incomes themselves (taxableIncome, with extraordinaryIncome under para 34 (1) and (2) Nr. 2 EStG and progressionIncome under para 32b EStG) or a year of wages of one person (wages), from which they are derived. Amounts are decimal strings in EUR with up to two decimals. With wages, joint must be false and the three incomes are absent.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "year"
+ ],
+ "properties": {
+  "schema": {
+   "const": "netflation.payroll.income-tax-input/1"
+  },
+  "year": {
+   "description": "The year of the assessment; its December ruleset gives the tariff, Soli and Pauschbeträge. The preview year needs the preview flag of the call.",
+   "type": "integer",
+   "minimum": 2000,
+   "maximum": 2100
+  },
+  "joint": {
+   "description": "Joint assessment of spouses (para 26b EStG), the Splittingtarif. Default false.",
+   "type": "boolean"
+  },
+  "churchTaxRate": {
+   "description": "Church tax as a fraction of the income tax (0.09; 0.08 in Bavaria and Baden-Württemberg); null or absent for none.",
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^0(\\.[0-9]{1,4})?$"
+  },
+  "taxableIncome": {
+   "description": "The zu versteuerndes Einkommen without the extraordinary income (the remaining income of para 34 (1) Satz 2 EStG); may be negative.",
+   "$ref": "#/$defs/signedAmount"
+  },
+  "extraordinaryIncome": {
+   "description": "Außerordentliche Einkünfte under para 34 (1) and (2) Nr. 2 EStG (an Abfindung), as they enter the zvE. Default 0.",
+   "$ref": "#/$defs/amount"
+  },
+  "progressionIncome": {
+   "description": "Income under the Progressionsvorbehalt (para 32b EStG, e.g. Arbeitslosengeld), as para 32b (2) Satz 1 Nr. 1 counts it. Default 0; a negative Progressionsvorbehalt is not modelled.",
+   "$ref": "#/$defs/amount"
+  },
+  "wages": {
+   "description": "A year of wages of one person instead of the incomes: the estimate derives them (Arbeitnehmer-Pauschbetrag, Sonderausgaben-Pauschbetrag, deductible Vorsorgeaufwendungen with the cap of para 10 (4) EStG).",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "wages"
+   ],
+   "properties": {
+    "wages": {
+     "description": "Arbeitslohn of the year taxed at the full tariff.",
+     "$ref": "#/$defs/amount"
+    },
+    "extraordinaryWages": {
+     "description": "An Entschädigung under para 24 Nr. 1 EStG taxed with para 34 (1) (an Abfindung).",
+     "$ref": "#/$defs/amount"
+    },
+    "wageReplacement": {
+     "description": "Lohnersatzleistungen under para 32b (1) Satz 1 Nr. 1 EStG (Arbeitslosengeld, Krankengeld, Elterngeld).",
+     "$ref": "#/$defs/amount"
+    },
+    "pensionContributions": {
+     "description": "The employee's pension contributions of the year.",
+     "$ref": "#/$defs/amount"
+    },
+    "healthContributions": {
+     "description": "The employee's health contributions of the year, the Zusatzbeitrag included.",
+     "$ref": "#/$defs/amount"
+    },
+    "careContributions": {
+     "description": "The employee's care contributions of the year.",
+     "$ref": "#/$defs/amount"
+    },
+    "unemploymentContributions": {
+     "description": "The employee's unemployment contributions of the year.",
+     "$ref": "#/$defs/amount"
+    },
+    "sickPayEntitlement": {
+     "description": "The health insurance includes Krankengeld (4 % of the health contribution is then not basic, para 10 (1) Nr. 3 a Satz 4 EStG). Default true.",
+     "type": "boolean"
+    }
+   }
+  }
+ },
+ "$defs": {
+  "amount": {
+   "type": "string",
+   "pattern": "^(0|[1-9][0-9]{0,9})(\\.[0-9]{1,2})?$"
+  },
+  "signedAmount": {
+   "type": "string",
+   "pattern": "^-?(0|[1-9][0-9]{0,9})(\\.[0-9]{1,2})?$"
+  }
+ }
+}

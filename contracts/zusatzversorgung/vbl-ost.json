@@ -1,0 +1,58 @@
+{
+ "schema": "netflation.payroll.zusatzversorgung-kasse/1",
+ "id": "vbl-ost",
+ "name": "Versorgungsanstalt des Bundes und der Länder, Abrechnungsverband Ost",
+ "shortName": "VBL Ost",
+ "region": "OST",
+ "oracleId": "VBL-Ost",
+ "svevAddition": true,
+ "description": "Tarifgebiet Ost. A small employer Umlage (§ 3 Nr. 56 EStG) and a capital-funded contribution of 6.25 %, of which the employee pays 4.25 % and the employer 2.0 % (§ 37a (1) ATV). Both capital shares are tax-free under § 3 Nr. 63 EStG (BFH VI R 57/08: the employee's financing share in the employer's total contribution counts as the employer's) and contribution-free up to 4 % of the pension ceiling (§ 1 (1) Satz 1 Nr. 9 SvEV). The Umlage rises to 2.59 % from January 2027 (35th Satzungsänderung).",
+ "review": {
+  "status": "self-reviewed",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "periods": [
+  {
+   "from": "2025-01",
+   "to": "2025-12",
+   "employerUmlage": "0.0106",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0200",
+   "employeeCapital": "0.0425",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "lff-zv-2025-2026",
+    "vbl-rechengroessen-2025-ost"
+   ]
+  },
+  {
+   "from": "2026-01",
+   "to": "2026-12",
+   "employerUmlage": "0.0106",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0200",
+   "employeeCapital": "0.0425",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "lff-zv-2025-2026",
+    "vbl-rechengroessen-2026-ost"
+   ]
+  },
+  {
+   "from": "2027-01",
+   "to": "2027-12",
+   "employerUmlage": "0.0259",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0200",
+   "employeeCapital": "0.0425",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "lff-zv-2026-2027",
+    "vbl-rechengroessen-2027-ost"
+   ]
+  }
+ ]
+}

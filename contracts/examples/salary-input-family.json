@@ -1,0 +1,21 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-01",
+ "monthlyGross": "6000.00",
+ "taxClass": "III",
+ "bundesland": "BY",
+ "churchMember": true,
+ "childrenCount": 2,
+ "over23": true,
+ "zusatzbeitragTotal": "0.0269",
+ "employment": "STANDARD",
+ "special": "NONE",
+ "werkstudentHoursPerWeek": null,
+ "werkstudentDuringSemester": true,
+ "privateHealth": null,
+ "benefits": null,
+ "oneOffs": [],
+ "rechtskreis": "WEST",
+ "minijobPensionExempt": false,
+ "taxFactor": null
+}

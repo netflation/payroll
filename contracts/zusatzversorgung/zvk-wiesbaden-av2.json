@@ -1,0 +1,57 @@
+{
+ "schema": "netflation.payroll.zusatzversorgung-kasse/1",
+ "id": "zvk-wiesbaden-av2",
+ "name": "Zusatzversorgungskasse für die Gemeinden und Gemeindeverbände in Wiesbaden (KDZ), Abrechnungsverband II",
+ "shortName": "ZVK Wiesbaden AV II",
+ "region": "WEST",
+ "oracleId": "ZVK-WI-II",
+ "svevAddition": false,
+ "description": "Capital-funded Pflichtbeitrag: employer and employee shares are tax-free under § 3 Nr. 63 EStG and contribution-free up to 4 % of the pension ceiling (the Kasse's Rechengrößen name both limits).",
+ "review": {
+  "status": "self-reviewed",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "periods": [
+  {
+   "from": "2025-01",
+   "to": "2025-12",
+   "employerUmlage": "0",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0750",
+   "employeeCapital": "0.0040",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": null,
+   "sources": [
+    "zvk-wiesbaden-beitragssaetze-av2",
+    "zvk-wiesbaden-rechengroessen-2025"
+   ]
+  },
+  {
+   "from": "2026-01",
+   "to": "2026-12",
+   "employerUmlage": "0",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0750",
+   "employeeCapital": "0.0040",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": null,
+   "sources": [
+    "zvk-wiesbaden-beitragssaetze-av2",
+    "zvk-wiesbaden-rechengroessen-2026"
+   ]
+  },
+  {
+   "from": "2027-01",
+   "to": "2027-12",
+   "employerUmlage": "0",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0750",
+   "employeeCapital": "0.0040",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": null,
+   "sources": [
+    "zvk-wiesbaden-rechengroessen-2027"
+   ]
+  }
+ ]
+}

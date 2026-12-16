@@ -1,0 +1,94 @@
+{
+ "schema": "netflation.payroll.ruleset/1",
+ "id": "de-2027-01",
+ "year": 2027,
+ "validFromMonth": 1,
+ "status": "proposed",
+ "review": {
+  "status": "unreviewed",
+  "reviewer": "Netflation, self-review (not an independent person)",
+  "note": "Not reviewed yet."
+ },
+ "pap": {
+  "programYear": 2027,
+  "program": "Lohnsteuer2027",
+  "source": "Lohnsteuer2027.xml (the BMF's PAP XML)",
+  "sha256": "abd40b42da9ea270691cf7f1b72c4a33d23ffc6d2a042c379b23e1ef80fda1bd"
+ },
+ "social": {
+  "healthRate": "0.073",
+  "healthAdditionalRate": "0.0145",
+  "healthBbgAnnual": "76500",
+  "healthJaegAnnual": "84150",
+  "healthJaegSpecialAnnual": "72900",
+  "pensionRate": "0.093",
+  "pensionBbgAnnual": "106200",
+  "unemploymentRate": "0.013",
+  "careRate": "0.018",
+  "careChildlessRate": "0.009",
+  "careSachsenSurcharge": "0.005",
+  "careChildDiscountRate": "0.0025",
+  "careChildDiscountMaxChildren": "4",
+  "pensionAverageEarningsAnnual": "53452",
+  "healthReducedRate": "0.07",
+  "bezugsgroesseMonthly": "4130"
+ },
+ "sources": [
+  {
+   "what": "PAP 2027, draft of 2026-10-08 (letter, Anlage 1 and 2 as PDF; no XML): Lohnsteuer, Soli, Vorsorgepauschale, church-tax basis. The program is hand-built from Anlage 1.",
+   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2026-10-08-PAP-2027-Entwurf.html"
+  },
+  {
+   "what": "Sozialversicherungsrechengroessen-Verordnung 2027 as the cabinet adopted it on 2026-10-07: Bezugsgroesse 49,560 (4,130 a month), Jahresarbeitsentgeltgrenzen 84,150 (para 6 (6) SGB V) and 72,900 (para 6 (7)), health ceiling 76,500, pension and unemployment ceiling 106,200, provisional Durchschnittsentgelt 2027 53,452",
+   "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html"
+  },
+  {
+   "what": "Bundesrat consent to that ordinance on 2026-11-20 (1070th session, item 48); not yet in the Bundesgesetzblatt on 2026-11-28 (Teil I up to Nr. 358)",
+   "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1070/48.html"
+  },
+  {
+   "what": "Average Zusatzbeitrag 2027: 2.9 % (BMG, 2026-10-30); the employee pays half",
+   "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+  },
+  {
+   "what": "Care insurance bill (Pflegeneuordnungsgesetz; cabinet 2026-09-30, Bundestag first reading 2026-11-05, Bundesrat first round 2026-11-20, not passed): surcharge for the childless 0.9 %, care ceiling raised with the health ceiling. Used as the BMF draft PAP uses it (BBGPV 76500, PVSATZAN + 0,009).",
+   "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/pflegeneuordnungsgesetz-pnog"
+  },
+  {
+   "what": "Mindestlohn 14.60 EUR from 2027-01-01 (Fuenfte Mindestlohnanpassungsverordnung): Geringfuegigkeitsgrenze 633",
+   "url": "https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html"
+  },
+  {
+   "what": "GKV-Beitragssatzstabilisierungsgesetz of 2026-07-24 (BGBl. 2026 I Nr. 228), Art. 2 Nr. 1, in force 2027-01-01 (Art. 8 (2)): new para 20 (2a) Satz 2 SGB IV, Uebergangsbereich factor F = (para 241 SGB V + para 242a SGB V + para 168 (1) Nr. 1b SGB VI) / Gesamtsozialversicherungsbeitragssatz",
+   "url": "https://www.buzer.de/gesetz/17632/a340692.htm"
+  }
+ ],
+ "note": "PROVISIONAL (status proposed). Average Zusatzbeitrag 2.9 % total; employee half 1.45 %. Follows the BMF draft PAP where a value is still a bill: the care surcharge for the childless is 0.9 % (0.6 % in the law in force) and care insurance is charged up to the health ceiling 76,500 (the ordinance alone leaves the care ceiling at the para 6 (7) SGB V limit, 72,900, by para 55 (2) SGB XI); both come from the Pflegeneuordnungsgesetz bill (pending careBill). If the bill fails or changes, careChildlessRate goes back to 0.006 and the engine needs a care ceiling of its own. The tax side (Grundfreibetrag 12,564, Arbeitnehmer-Pauschbetrag 1,430, the tariff with a 47 % step, Kinderfreibetrag 10,056) is the Einkommensteuerreformgesetz 2027 as the draft PAP carries it; that law is not passed either (pending papDraft). Care child discount as in 2026.",
+ "employment": {
+  "minijobThresholdMonthly": "633",
+  "minijobPensionMinBaseMonthly": "175",
+  "minijobEmployerPensionRate": "0.15",
+  "uebergangsbereichUpperMonthly": "2000",
+  "uebergangsbereichFactor": "0.7683",
+  "uebergangsbereichMethod": "twoBases",
+  "azubiSvExemptionMonthly": "325",
+  "bavTaxFreeShareOfPensionBbg": "0.08",
+  "bavSvFreeShareOfPensionBbg": "0.04",
+  "werkstudentWeeklyHoursLimit": "20"
+ },
+ "employmentNote": "Minijob limit 633 = 14.60 x 130 / 3 rounded up (para 8 (1a) SGB IV; Mindestlohn 2027 is law). Uebergangsbereich factor F 0.7683 = 32.5 % / 42.3 %: from 2027-01-01 para 20 (2a) Satz 2 SGB IV takes as numerator the general health rate (para 241 SGB V, 14.6) plus the average Zusatzbeitrag (para 242a SGB V, 2.9) plus the Minijob employer pension percentage of para 168 (1) Nr. 1b SGB VI (15), no longer the fixed 28 % (GKV-Beitragssatzstabilisierungsgesetz of 2026-07-24, BGBl. 2026 I Nr. 228, Art. 2 Nr. 1, in force 2027-01-01 by Art. 8 (2)); the denominator is the Gesamtsozialversicherungsbeitragssatz 42.3 (18.6 + 2.6 + 14.6 + 2.9 + 3.6). Computed here from the rates above, rounded to four places; Haufe (2026-11-04) also gives 0.7683. The BMAS notice in the Bundesanzeiger for 2027 (due by 2026-12-31, para 20 (2a) Satz 5 SGB IV) was not found on 2026-12-01. The employer flat health contribution of a Minijob (para 249b SGB V: 13 % until 2026, from 2027 the general rate plus the average Zusatzbeitrag, same law Art. 1 Nr. 64) is not modelled by the engine, so no field carries it. Azubi limit 325, bAV shares, Minijob pension base 175 and the employer's 15 % carried over from 2026, not checked again for 2027.",
+ "pending": [
+  {
+   "kind": "papDraft",
+   "date": "2026-10-08"
+  },
+  {
+   "kind": "ceilingsConsented",
+   "date": "2026-11-20"
+  },
+  {
+   "kind": "careBill",
+   "date": "2026-09-30"
+  }
+ ]
+}

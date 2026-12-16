@@ -1,0 +1,11 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-01",
+ "monthlyGross": "4000.00",
+ "taxClass": "I",
+ "bundesland": "be",
+ "churchMember": true,
+ "childrenCount": 0,
+ "over23": true,
+ "zusatzbeitragTotal": null
+}

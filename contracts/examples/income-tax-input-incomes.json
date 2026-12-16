@@ -1,0 +1,9 @@
+{
+ "schema": "netflation.payroll.income-tax-input/1",
+ "year": 2026,
+ "joint": false,
+ "churchTaxRate": "0.09",
+ "taxableIncome": "37086.00",
+ "extraordinaryIncome": "50000.00",
+ "progressionIncome": "0.00"
+}

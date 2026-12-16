@@ -1,0 +1,15 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-05",
+ "monthlyGross": "4000.00",
+ "taxClass": "I",
+ "bundesland": "BE",
+ "benefits": {
+  "companyCar": {
+   "listPrice": "40000.00",
+   "driveType": "ELECTRIC",
+   "distanceToWorkKm": 10,
+   "acquired": "2025-13"
+  }
+ }
+}

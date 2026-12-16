@@ -1,0 +1,53 @@
+# The engine's checks, on every pull request and every push to main, on GitHub's hosted runners. The job's name, `ci`, is
+# the check the main branch requires. Read-only: it can neither push nor publish.
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: ci
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      # Also checks the wrapper JAR against Gradle's published checksums before any ./gradlew runs.
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+
+      - name: Tests (JVM, JS, and the npm package's production bundle)
+        run: ./gradlew allTests
+
+      - name: The JS lock file is unchanged
+        run: git diff --exit-code -- kotlin-js-store/yarn.lock
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22" # the oldest Node line the package supports
+
+      - name: The npm package's tests on Node 22
+        working-directory: npm
+        env:
+          BUNDLE_CORPUS: ${{ github.workspace }}/build/bundle-corpus/corpus.json
+        run: node --version && node --test test/*.test.mjs
+
+      - name: The npm package's files
+        run: node .github/scripts/check-package.mjs

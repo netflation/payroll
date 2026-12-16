@@ -1,0 +1,535 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://netflation.com/contracts/salary-input/3",
+ "title": "Netflation salary input, version 3",
+ "description": "Input for an employee: monthly pay in EUR, statutory or private health insurance, employment type, benefits and the one-time payments of the year, each with the month it is paid in. Every optional group means \"does not apply\" when absent or null. Version 1 documents (core fields only) and version 2 documents (at most one one-time payment, `oneOff`, which the codec reads as paid in the calculation month) remain readable. The Zusatzversorgung (supplementary public-sector pension) was added to version 3 as an optional group, absent unless it applies. Features not listed are deferred and rejected as unknown fields; see field-inventory.json.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "period",
+  "monthlyGross",
+  "taxClass",
+  "bundesland"
+ ],
+ "properties": {
+  "schema": {
+   "const": "netflation.payroll.salary-input/3"
+  },
+  "period": {
+   "description": "Calendar month the calculation is for; selects the ruleset. Unsupported months are rejected, never rounded to a neighbour.",
+   "type": "string",
+   "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+  },
+  "monthlyGross": {
+   "description": "Monthly gross in EUR, decimal string, whole cents, greater than zero. 0 only in a month whose only pay is an Entschädigung (every one-time payment has entschaedigung true; ordinary employment, statutory insurance, no benefits, no Zusatzversorgung): the former employer pays an Abfindung after the job ended (R 39b.6 (3) Satz 1 LStR; BMF letter of 13 December 2024 on ELStAM, Rz. 61); the engine refuses 0 in every other case.",
+   "type": "string",
+   "pattern": "^(0|[1-9][0-9]{0,8})(\\.[0-9]{1,2})?$"
+  },
+  "taxClass": {
+   "enum": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI"
+   ]
+  },
+  "bundesland": {
+   "enum": [
+    "BW",
+    "BY",
+    "BE",
+    "BB",
+    "HB",
+    "HH",
+    "HE",
+    "MV",
+    "NI",
+    "NW",
+    "RP",
+    "SL",
+    "SN",
+    "ST",
+    "SH",
+    "TH"
+   ]
+  },
+  "churchMember": {
+   "type": "boolean",
+   "default": false
+  },
+  "childrenCount": {
+   "description": "The number of children of any age, for the care insurance only: with none, the surcharge for the childless (with over23); the discount for the 2nd to 5th child counts those under 25 (childrenUnder25). The tax child allowances are childTaxAllowances. Without childTaxAllowances the engine still reads this number as one allowance per child for the tax (ZKF), as before childTaxAllowances existed.",
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 99,
+   "default": 0
+  },
+  "childrenUnder25": {
+   "description": "Of the childrenCount children, those under 25. The care discount for the 2nd to 5th child counts only them (para 55 (3) Satz 4 SGB XI); every child of any age still frees from the surcharge for the childless. Absent or null: all children are under 25, the reading before this field existed. At most childrenCount (the codec checks it). Added to version 3 as an optional field, absent from documents that never had it.",
+   "type": [
+    "integer",
+    "null"
+   ],
+   "minimum": 0,
+   "maximum": 99
+  },
+  "over23": {
+   "description": "Age 23 or older. With no children this adds the care-insurance surcharge for the childless.",
+   "type": "boolean",
+   "default": true
+  },
+  "rechtskreis": {
+   "description": "Place of employment for pension and unemployment insurance: WEST (old Laender) or OST (new Laender and former East Berlin). Until 2024 the two had different contribution ceilings; from 2025 there is one, and the value no longer matters. Follows the place of employment, not the Bundesland.",
+   "enum": [
+    "WEST",
+    "OST"
+   ],
+   "default": "WEST"
+  },
+  "minijobPensionExempt": {
+   "description": "Minijob only: the employee asked the employer to be exempted from the pension insurance (para 6 (1b) SGB VI). Otherwise the employee pays the pension contribution above the employer's flat 15 % (3.6 % of the pay, at least on 175 EUR).",
+   "type": "boolean",
+   "default": false
+  },
+  "taxFactor": {
+   "description": "Faktorverfahren (para 39f EStG): the factor of tax class IV with factor as the ELStAM shows it, three decimals, 0.000 to 0.999 (the Finanzamt enters one only below 1). Only with taxClass IV (the codec rejects another class) and without benefits.taxAllowanceAnnual (the calculator rejects it: the Finanzamt puts allowances into the factor). Absent or null: no factor.",
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^0\\.[0-9]{3}$"
+  },
+  "childTaxAllowances": {
+   "description": "The Kinderfreibeträge of the tax card (ELStAM), the PAP input ZKF: 0.0 to 6.0 in steps of 0.5, decimal string with one decimal. A single parent in class I or II usually has 0.5 per child, married partners in class III or IV usually 1.0 per child (the PAP gives 1.0 the full child allowance in classes I to III and half of it in class IV). They change the Solidaritätszuschlag and the church tax, never the Lohnsteuer, and count in classes I to IV only (in V and VI the PAP gives them no allowance). Absent or null: the tax card is not known, ZKF is childrenCount. Added to version 3 as an optional field, absent from documents that never had it.",
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^([0-5]\\.[05]|6\\.0)$"
+  },
+  "civilServantHealth": {
+   "description": "How a civil servant (employment BEAMTE) is insured for health; only with BEAMTE. statutory: a voluntary member of the statutory health insurance, who pays the reduced rate (para 243 SGB V, 14.0 %) plus the insurer's whole Zusatzbeitrag and half the care rate alone; false: privately insured, premiums in privateHealth. pauschaleBeihilfe: the Dienstherr pays the pauschale Beihilfe (half the health contribution, which the engine works out; with private insurance it is privateHealth.employerSubsidy). Absent or null keeps the reading before it existed: a privateHealth premium comes off the net in full, a statutory insurance is not calculated. Added to version 3 as an optional field, absent from documents that never had it.",
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "statutory",
+    "pauschaleBeihilfe"
+   ],
+   "properties": {
+    "statutory": {
+     "type": "boolean"
+    },
+    "pauschaleBeihilfe": {
+     "type": "boolean"
+    }
+   }
+  },
+  "zusatzbeitragTotal": {
+   "description": "Insurer's total Zusatzbeitrag as a fraction (0.029 = 2.9 %), at most two decimals of a percent. Absent or null uses the ruleset average.",
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^0(\\.0[0-9]{0,3})?$"
+  },
+  "employment": {
+   "description": "Beschaeftigungsart. BEAMTE and SONSTIGE pay no contributions; AZUBI is exempt up to the ruleset limit.",
+   "enum": [
+    "STANDARD",
+    "AZUBI",
+    "BEAMTE",
+    "SONSTIGE"
+   ],
+   "default": "STANDARD"
+  },
+  "special": {
+   "description": "Special employment, at most one: MINIJOB (no tax, no employee contributions, up to the ruleset limit), UEBERGANGSBEREICH (reduced contribution base between the Minijob limit and 2,000 EUR), WERKSTUDENT (pension only during the semester).",
+   "enum": [
+    "NONE",
+    "MINIJOB",
+    "UEBERGANGSBEREICH",
+    "WERKSTUDENT"
+   ],
+   "default": "NONE"
+  },
+  "werkstudentHoursPerWeek": {
+   "description": "Only with special WERKSTUDENT.",
+   "type": [
+    "integer",
+    "null"
+   ],
+   "minimum": 1,
+   "maximum": 60
+  },
+  "werkstudentDuringSemester": {
+   "description": "Only with special WERKSTUDENT; false means semester holidays.",
+   "type": "boolean",
+   "default": true
+  },
+  "privateHealth": {
+   "description": "Present when privately insured; replaces statutory health and care contributions with the net premium.",
+   "oneOf": [
+    {
+     "$ref": "#/$defs/privateHealth"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "benefits": {
+   "description": "Benefits in kind, bAV, VwL, net deductions and a tax allowance.",
+   "oneOf": [
+    {
+     "$ref": "#/$defs/benefits"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "oneOffs": {
+   "description": "The one-time payments of the calculation year (bonus, Christmas pay), in any order. Each one is taxed and charged in its own month, after those of the earlier months; payments of the same month are charged together. A product may limit how many it offers; the contract does not.",
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/oneOff"
+   },
+   "default": []
+  },
+  "zusatzversorgung": {
+   "description": "The supplementary public-sector pension (VBL or a municipal Kasse): exactly one of `kasse` (an id of the engine's catalog, contracts/zusatzversorgung) and `rates` (another Kasse). Absent when there is none. Rules: docs/design/zusatzversorgung.md.",
+   "oneOf": [
+    {
+     "$ref": "#/$defs/zusatzversorgung"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  }
+ },
+ "$defs": {
+  "amount": {
+   "description": "Amount in EUR: decimal string, whole cents, not negative.",
+   "type": "string",
+   "pattern": "^(0|[1-9][0-9]{0,8})(\\.[0-9]{1,2})?$"
+  },
+  "privateHealth": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "healthPremium",
+    "carePremium"
+   ],
+   "properties": {
+    "healthPremium": {
+     "$ref": "#/$defs/amount"
+    },
+    "carePremium": {
+     "$ref": "#/$defs/amount"
+    },
+    "employerSubsidy": {
+     "$ref": "#/$defs/amount"
+    },
+    "basis": {
+     "description": "Why private insurance is lawful at or below the Jahresarbeitsentgeltgrenze, as the person stated it (para 5 (5), 6 (3), (3a), (7) and 8 (1) SGB V; SalaryCalculator.privateHealthCheck). It changes no figure. Absent: none stated; an entry at or below the limit without one is refused by the Rechner. Added to version 3 as an optional field, absent from documents that never had it.",
+     "enum": ["PRIVATE_SINCE_2002", "AGE_55", "EXEMPT_LIMIT_RAISED", "EXEMPT_PARENTAL_LEAVE", "EXEMPT_CARE_LEAVE", "EXEMPT_HALF_TIME", "EXEMPT_PENSION_OR_STUDY", "OTHER_FREE_STATUS", "MAINLY_SELF_EMPLOYED", "TEMPORARY_CUT"]
+    }
+   }
+  },
+  "car": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "listPrice",
+    "driveType",
+    "distanceToWorkKm"
+   ],
+   "properties": {
+    "listPrice": {
+     "$ref": "#/$defs/amount"
+    },
+    "driveType": {
+     "enum": [
+      "COMBUSTION",
+      "PLUGIN_HYBRID",
+      "ELECTRIC"
+     ]
+    },
+    "distanceToWorkKm": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 200
+    },
+    "employeeContribution": {
+     "description": "What the employee pays per month for the car's private use (Nutzungsentgelt: a flat fee, a fee per km, leasing rates or car costs taken over). It lowers the taxable value, the commute part included, never below zero, and is withheld from the net pay in full. A one-time payment towards the purchase price is not this field.",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/amount"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "acquired": {
+     "description": "Month the car was acquired (purchase or start of the lease), yyyy-mm. The fraction of the list price for electric and hybrid cars depends on it. Absent or null: the calculation month.",
+     "oneOf": [
+      {
+       "type": "string",
+       "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "bike": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "listPrice"
+   ],
+   "properties": {
+    "listPrice": {
+     "$ref": "#/$defs/amount"
+    },
+    "salaryExtra": {
+     "type": "boolean",
+     "default": false
+    },
+    "providedFrom": {
+     "description": "Month the employer first handed the bicycle to an employee for private use, yyyy-mm. Absent or null: the calculation month.",
+     "oneOf": [
+      {
+       "type": "string",
+       "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "vwl": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "total",
+    "employer"
+   ],
+   "properties": {
+    "total": {
+     "$ref": "#/$defs/amount"
+    },
+    "employer": {
+     "$ref": "#/$defs/amount"
+    }
+   }
+  },
+  "benefits": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [],
+   "properties": {
+    "companyCar": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/car"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "companyBike": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/bike"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "pensionContribution": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/amount"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "vwl": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/vwl"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "nonCashBenefit": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/amount"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "netDeductions": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/amount"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "taxAllowanceAnnual": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/amount"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "oneOff": {
+   "description": "One one-time payment.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "amount",
+    "month"
+   ],
+   "properties": {
+    "amount": {
+     "$ref": "#/$defs/amount",
+     "description": "Positive; the codec rejects 0."
+    },
+    "month": {
+     "description": "The month of the calculation year in which it is paid, 1 to 12. Ignored when distributed.",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "distributed": {
+     "description": "Spread evenly over twelve months: a twelfth of all distributed payments together joins every month's gross.",
+     "type": "boolean",
+     "default": false
+    },
+    "zusatzversorgungspflichtig": {
+     "description": "With a zusatzversorgung: the payment is part of the zusatzversorgungspflichtiges Entgelt (the Jahressonderzahlung is). Ignored without one.",
+     "type": "boolean",
+     "default": true
+    },
+    "entschaedigung": {
+     "description": "An Entschädigung within the meaning of para 24 Nr. 1 EStG paid for the loss of the job (an Abfindung): taxed as a sonstiger Bezug of its month with the amount also in the PAP's SONSTENT (kept out of the Vorsorgepauschale), no social contributions, no Zusatzversorgung (zusatzversorgungspflichtig is ignored). Not with distributed (the codec rejects it), not in a Minijob, and from 2025 only (the calculator rejects earlier years, whose PAP also offered the Fünftelregelung). Written only when true.",
+     "type": "boolean",
+     "default": false
+    }
+   }
+  },
+  "zvRate": {
+   "description": "A fraction of the zusatzversorgungspflichtiges Entgelt below 0.25, decimal string: 0.0549 is 5.49 %.",
+   "type": "string",
+   "pattern": "^0(\\.[0-9]{1,10})?$"
+  },
+  "zusatzversorgung": {
+   "description": "Exactly one of kasse and rates.",
+   "oneOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "kasse"
+     ],
+     "properties": {
+      "kasse": {
+       "description": "Id of a Kasse with sourced rates, for example vbl-west, vbl-ost, bvk-zvk, zvk-wiesbaden, zvk-wiesbaden-av2. The calculation rejects an unknown id or a month outside its data.",
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "rates"
+     ],
+     "properties": {
+      "rates": {
+       "$ref": "#/$defs/zvRates"
+      }
+     }
+    }
+   ]
+  },
+  "zvRates": {
+   "description": "The rates of another Kasse.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "employerUmlage"
+   ],
+   "properties": {
+    "employerUmlage": {
+     "$ref": "#/$defs/zvRate",
+     "description": "Employer Umlage: tax-free under para 3 Nr. 56 EStG up to its limit, then flat-taxed, then taxable pay."
+    },
+    "employeeUmlage": {
+     "$ref": "#/$defs/zvRate",
+     "description": "Employee Umlage-Beitrag, withheld from taxed pay. Default 0."
+    },
+    "employerCapital": {
+     "$ref": "#/$defs/zvRate",
+     "description": "Employer contribution to a capital-funded part (para 3 Nr. 63 EStG). Default 0."
+    },
+    "employeeCapital": {
+     "$ref": "#/$defs/zvRate",
+     "description": "Employee contribution to a capital-funded part, tax-free under para 3 Nr. 63 EStG. Default 0."
+    },
+    "employerLevy": {
+     "description": "Sanierungsgeld or a similar employer payment that is not pay; null when it depends on the employer. Default 0.",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/zvRate"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "flatTaxLimitMonthly": {
+     "$ref": "#/$defs/amount",
+     "description": "The monthly amount of the Umlage the tariff has the employer flat-tax (para 16 (2) ATV 89.48, VBL West para 37 (2) ATV 92.03). Default 89.48."
+    },
+    "svevAddition": {
+     "description": "Para 1 (1) Satz 3 and 4 SvEV apply (true for the public-sector Kassen, which had a Gesamtversorgung until 2000). Default true.",
+     "type": "boolean",
+     "default": true
+    }
+   }
+  }
+ }
+}

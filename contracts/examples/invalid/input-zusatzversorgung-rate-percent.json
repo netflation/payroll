@@ -1,0 +1,12 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-06",
+ "monthlyGross": "4203.56",
+ "taxClass": "I",
+ "bundesland": "NW",
+ "zusatzversorgung": {
+  "rates": {
+   "employerUmlage": "5.49"
+  }
+ }
+}

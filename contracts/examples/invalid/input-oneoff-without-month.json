@@ -1,0 +1,8 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-05",
+ "monthlyGross": "4000.00",
+ "taxClass": "I",
+ "bundesland": "BE",
+ "oneOffs": [{"amount": "1000.00"}]
+}

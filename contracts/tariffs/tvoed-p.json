@@ -1,0 +1,700 @@
+{
+ "schema": "netflation.payroll.tariff/1",
+ "area": "tvoed-p",
+ "name": "TVöD-P",
+ "title": "Anlage E (VKA) zum TVöD: Pflegedienst in Krankenhäusern und Pflege- und Betreuungseinrichtungen (P-Gruppen)",
+ "reviewStatus": "unreviewed",
+ "coveredUntil": {
+  "until": "2027-03-31",
+  "source": {
+   "id": "vka-tvoed-at-2027",
+   "page": 51,
+   "clause": "§ 39 Abs. 3 Buchst. c TVöD"
+  }
+ },
+ "steps": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "groups": [
+  "P 5",
+  "P 6",
+  "P 7",
+  "P 8",
+  "P 9",
+  "P 10",
+  "P 11",
+  "P 12",
+  "P 13",
+  "P 14",
+  "P 15",
+  "P 16"
+ ],
+ "sectors": [],
+ "weeklyHours": [
+  {
+   "validFrom": "2018-03-01",
+   "validTo": null,
+   "tarifgebiet": "west",
+   "hours": "39",
+   "sources": [
+    {
+     "id": "vka-tvoed-b-2019",
+     "page": 14,
+     "clause": "§ 6 Abs. 1 Satz 1 Buchst. b TVöD"
+    },
+    {
+     "id": "vka-tvoed-at-2027",
+     "page": 11,
+     "clause": "§ 6 Abs. 1 Satz 1 TVöD"
+    }
+   ]
+  },
+  {
+   "validFrom": "2018-03-01",
+   "validTo": "2021-12-31",
+   "tarifgebiet": "east",
+   "hours": "40",
+   "sources": [
+    {
+     "id": "vka-tvoed-b-2019",
+     "page": 14,
+     "clause": "§ 6 Abs. 1 Satz 1 Buchst. b TVöD"
+    },
+    {
+     "id": "vka-tvoed-b-2021",
+     "page": 15,
+     "clause": "§ 6 Abs. 1 Satz 1 Buchst. b TVöD"
+    }
+   ]
+  },
+  {
+   "validFrom": "2022-01-01",
+   "validTo": "2022-12-31",
+   "tarifgebiet": "east",
+   "hours": "39.5",
+   "sources": [
+    {
+     "id": "vka-tvoed-b-2021",
+     "page": 15,
+     "clause": "§ 6 Abs. 1 Satz 1 Buchst. b TVöD"
+    }
+   ]
+  },
+  {
+   "validFrom": "2023-01-01",
+   "validTo": null,
+   "tarifgebiet": "east",
+   "hours": "39",
+   "sources": [
+    {
+     "id": "vka-tvoed-b-2021",
+     "page": 15,
+     "clause": "§ 6 Abs. 1 Satz 1 Buchst. b TVöD"
+    },
+    {
+     "id": "vka-tvoed-at-2027",
+     "page": 11,
+     "clause": "§ 6 Abs. 1 Satz 1 TVöD"
+    }
+   ]
+  }
+ ],
+ "stepRules": [
+  {
+   "validFrom": "2018-03-01",
+   "validTo": null,
+   "groups": [
+    "P 5",
+    "P 6"
+   ],
+   "entryStep": 1,
+   "yearsInPreviousStep": {
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 5
+   },
+   "sources": [
+    {
+     "id": "vka-bt-b-2026",
+     "page": 13,
+     "clause": "§ 16 (VKA) Abs. 3 TVöD (no exception in § 51a BT-B)"
+    }
+   ]
+  },
+  {
+   "validFrom": "2018-03-01",
+   "validTo": null,
+   "groups": [
+    "P 7",
+    "P 8"
+   ],
+   "entryStep": 2,
+   "yearsInPreviousStep": {
+    "3": 3,
+    "4": 3,
+    "5": 4,
+    "6": 5
+   },
+   "sources": [
+    {
+     "id": "vka-bt-b-2026",
+     "page": 13,
+     "clause": "§ 51a Abs. 2 und 3 BT-B"
+    },
+    {
+     "id": "vka-tvoed-b-2019",
+     "page": 30,
+     "clause": "§ 16 Abs. 2.2 und 3.2 TVöD-B"
+    }
+   ]
+  },
+  {
+   "validFrom": "2018-03-01",
+   "validTo": null,
+   "groups": [
+    "P 9",
+    "P 10",
+    "P 11",
+    "P 12",
+    "P 13",
+    "P 14",
+    "P 15",
+    "P 16"
+   ],
+   "entryStep": 2,
+   "yearsInPreviousStep": {
+    "3": 2,
+    "4": 3,
+    "5": 4,
+    "6": 5
+   },
+   "sources": [
+    {
+     "id": "vka-bt-b-2026",
+     "page": 13,
+     "clause": "§ 51a Abs. 2 BT-B"
+    },
+    {
+     "id": "vka-tvoed-b-2019",
+     "page": 30,
+     "clause": "§ 16 Abs. 2.2 TVöD-B"
+    }
+   ]
+  }
+ ],
+ "stepRulesMonth": {
+  "id": "vka-tvoed-at-2027",
+  "page": 24,
+  "clause": "§ 17 Abs. 1 TVöD"
+ },
+ "rounding": {
+  "id": "vka-tvoed-at-2027",
+  "page": 37,
+  "clause": "§ 24 Abs. 4 TVöD"
+ },
+ "jahressonderzahlung": {
+  "rules": [
+   {
+    "fromYear": 2019,
+    "toYear": 2021,
+    "sector": "all",
+    "bands": [
+     {
+      "groups": [
+       "P 5",
+       "P 6",
+       "P 7",
+       "P 8"
+      ],
+      "rate": "0.7974"
+     },
+     {
+      "groups": [
+       "P 9",
+       "P 10",
+       "P 11",
+       "P 12",
+       "P 13",
+       "P 14",
+       "P 15",
+       "P 16"
+      ],
+      "rate": "0.7048"
+     }
+    ],
+    "sources": [
+     {
+      "id": "vka-tvoed-b-2019",
+      "page": 40,
+      "clause": "§ 20 Abs. 2.1 TVöD-B"
+     },
+     {
+      "id": "vka-tvoed-b-2021",
+      "page": 43,
+      "clause": "§ 20 Abs. 2.1 TVöD-B (bis 2021 79,74, ab 2022 84,74 Prozent)"
+     }
+    ]
+   },
+   {
+    "fromYear": 2022,
+    "toYear": 2025,
+    "sector": "all",
+    "bands": [
+     {
+      "groups": [
+       "P 5",
+       "P 6",
+       "P 7",
+       "P 8"
+      ],
+      "rate": "0.8474"
+     },
+     {
+      "groups": [
+       "P 9",
+       "P 10",
+       "P 11",
+       "P 12",
+       "P 13",
+       "P 14",
+       "P 15",
+       "P 16"
+      ],
+      "rate": "0.7048"
+     }
+    ],
+    "sources": [
+     {
+      "id": "vka-tvoed-b-2021",
+      "page": 43,
+      "clause": "§ 20 Abs. 2.1 TVöD-B (bis 2021 79,74, ab 2022 84,74 Prozent)"
+     },
+     {
+      "id": "vka-bt-b-2025-07",
+      "page": 16,
+      "clause": "§ 52a BT-B (Stand 1. Juli 2025)"
+     }
+    ]
+   },
+   {
+    "fromYear": 2026,
+    "toYear": null,
+    "sector": "all",
+    "bands": [
+     {
+      "groups": [
+       "P 5",
+       "P 6",
+       "P 7",
+       "P 8"
+      ],
+      "rate": "0.90"
+     },
+     {
+      "groups": [
+       "P 9",
+       "P 10",
+       "P 11",
+       "P 12",
+       "P 13",
+       "P 14",
+       "P 15",
+       "P 16"
+      ],
+      "rate": "0.85"
+     }
+    ],
+    "sources": [
+     {
+      "id": "vka-bt-b-2026",
+      "page": 16,
+      "clause": "§ 52a BT-B"
+     },
+     {
+      "id": "vka-bt-k-2026",
+      "page": 16,
+      "clause": "Zu § 20 (VKA) Abs. 3 BT-K"
+     }
+    ]
+   }
+  ],
+  "east": [
+   {
+    "year": 2019,
+    "factor": "0.82",
+    "groups": null,
+    "sources": [
+     {
+      "id": "vka-tvoed-b-2019",
+      "page": 40,
+      "clause": "§ 20 Abs. 3 Satz 1 TVöD-B"
+     }
+    ]
+   },
+   {
+    "year": 2020,
+    "factor": "0.88",
+    "groups": null,
+    "sources": [
+     {
+      "id": "vka-tvoed-b-2019",
+      "page": 40,
+      "clause": "§ 20 Abs. 3 Satz 1 TVöD-B"
+     }
+    ]
+   },
+   {
+    "year": 2021,
+    "factor": "0.94",
+    "groups": null,
+    "sources": [
+     {
+      "id": "vka-tvoed-b-2019",
+      "page": 40,
+      "clause": "§ 20 Abs. 3 Satz 1 TVöD-B"
+     }
+    ]
+   }
+  ]
+ },
+ "tables": [
+  {
+   "id": "tvoed-p-2024-03",
+   "validFrom": "2024-03-01",
+   "validTo": "2025-03-31",
+   "source": {
+    "id": "vka-tvoed-b-2024",
+    "page": 126,
+    "heading": "Anlage E (Pflegedienst), gültig ab 1. März 2024"
+   },
+   "agreeingSources": [
+    {
+     "id": "vka-bt-b-2026",
+     "page": 26,
+     "heading": "Anlage E (Pflegedienst), gültig bis 31. März 2025"
+    }
+   ],
+   "cells": {
+    "P 5": [
+     "2718.00",
+     "2950.63",
+     "3019.01",
+     "3133.28",
+     "3219.01",
+     "3420.40"
+    ],
+    "P 6": [
+     "2820.44",
+     "2990.59",
+     "3161.86",
+     "3526.14",
+     "3619.00",
+     "3790.39"
+    ],
+    "P 7": [
+     null,
+     "3304.69",
+     "3490.40",
+     "3776.15",
+     "3919.00",
+     "4066.15"
+    ],
+    "P 8": [
+     null,
+     "3490.40",
+     "3647.59",
+     "3849.10",
+     "4011.86",
+     "4239.52"
+    ],
+    "P 9": [
+     null,
+     "3770.53",
+     "3951.87",
+     "4072.74",
+     "4305.27",
+     "4403.33"
+    ],
+    "P 10": [
+     null,
+     "3951.87",
+     "4072.74",
+     "4415.60",
+     "4581.08",
+     "4685.28"
+    ],
+    "P 11": [
+     null,
+     "4174.11",
+     "4304.05",
+     "4628.90",
+     "4844.63",
+     "4942.71"
+    ],
+    "P 12": [
+     null,
+     "4398.42",
+     "4535.73",
+     "4878.96",
+     "5089.81",
+     "5187.87"
+    ],
+    "P 13": [
+     null,
+     "4622.78",
+     "4767.43",
+     "5129.03",
+     "5390.13",
+     "5457.55"
+    ],
+    "P 14": [
+     null,
+     "4734.92",
+     "4883.26",
+     "5254.07",
+     "5757.88",
+     "5849.82"
+    ],
+    "P 15": [
+     null,
+     "4847.09",
+     "4999.09",
+     "5379.10",
+     "5833.89",
+     "6007.57"
+    ],
+    "P 16": [
+     null,
+     "4948.85",
+     "5114.94",
+     "5651.24",
+     "6276.41",
+     "6552.17"
+    ]
+   }
+  },
+  {
+   "id": "tvoed-p-2025-04",
+   "validFrom": "2025-04-01",
+   "validTo": "2026-04-30",
+   "source": {
+    "id": "vka-bt-b-2026",
+    "page": 27,
+    "heading": "Anlage E (Pflegedienst), gültig vom 1. April 2025 bis 30. April 2026"
+   },
+   "cells": {
+    "P 5": [
+     "2828.00",
+     "3060.63",
+     "3129.01",
+     "3243.28",
+     "3329.01",
+     "3530.40"
+    ],
+    "P 6": [
+     "2930.44",
+     "3100.59",
+     "3271.86",
+     "3636.14",
+     "3729.00",
+     "3904.10"
+    ],
+    "P 7": [
+     null,
+     "3414.69",
+     "3600.40",
+     "3889.43",
+     "4036.57",
+     "4188.13"
+    ],
+    "P 8": [
+     null,
+     "3600.40",
+     "3757.59",
+     "3964.57",
+     "4132.22",
+     "4366.71"
+    ],
+    "P 9": [
+     null,
+     "3883.65",
+     "4070.43",
+     "4194.92",
+     "4434.43",
+     "4535.43"
+    ],
+    "P 10": [
+     null,
+     "4070.43",
+     "4194.92",
+     "4548.07",
+     "4718.51",
+     "4825.84"
+    ],
+    "P 11": [
+     null,
+     "4299.33",
+     "4433.17",
+     "4767.77",
+     "4989.97",
+     "5090.99"
+    ],
+    "P 12": [
+     null,
+     "4530.37",
+     "4671.80",
+     "5025.33",
+     "5242.50",
+     "5343.51"
+    ],
+    "P 13": [
+     null,
+     "4761.46",
+     "4910.45",
+     "5282.90",
+     "5551.83",
+     "5621.28"
+    ],
+    "P 14": [
+     null,
+     "4876.97",
+     "5029.76",
+     "5411.69",
+     "5930.62",
+     "6025.31"
+    ],
+    "P 15": [
+     null,
+     "4992.50",
+     "5149.06",
+     "5540.47",
+     "6008.91",
+     "6187.80"
+    ],
+    "P 16": [
+     null,
+     "5097.32",
+     "5268.39",
+     "5820.78",
+     "6464.70",
+     "6748.74"
+    ]
+   }
+  },
+  {
+   "id": "tvoed-p-2026-05",
+   "validFrom": "2026-05-01",
+   "validTo": null,
+   "source": {
+    "id": "vka-bt-b-2026",
+    "page": 28,
+    "heading": "Anlage E (Pflegedienst), gültig ab 1. Mai 2026"
+   },
+   "cells": {
+    "P 5": [
+     "2907.18",
+     "3146.33",
+     "3216.62",
+     "3334.09",
+     "3422.22",
+     "3629.25"
+    ],
+    "P 6": [
+     "3012.49",
+     "3187.41",
+     "3363.47",
+     "3737.95",
+     "3833.41",
+     "4013.41"
+    ],
+    "P 7": [
+     null,
+     "3510.30",
+     "3701.21",
+     "3998.33",
+     "4149.59",
+     "4305.40"
+    ],
+    "P 8": [
+     null,
+     "3701.21",
+     "3862.80",
+     "4075.58",
+     "4247.92",
+     "4488.98"
+    ],
+    "P 9": [
+     null,
+     "3992.39",
+     "4184.40",
+     "4312.38",
+     "4558.59",
+     "4662.42"
+    ],
+    "P 10": [
+     null,
+     "4184.40",
+     "4312.38",
+     "4675.42",
+     "4850.63",
+     "4960.96"
+    ],
+    "P 11": [
+     null,
+     "4419.71",
+     "4557.30",
+     "4901.27",
+     "5129.69",
+     "5233.54"
+    ],
+    "P 12": [
+     null,
+     "4657.22",
+     "4802.61",
+     "5166.04",
+     "5389.29",
+     "5493.13"
+    ],
+    "P 13": [
+     null,
+     "4894.78",
+     "5047.94",
+     "5430.82",
+     "5707.28",
+     "5778.68"
+    ],
+    "P 14": [
+     null,
+     "5013.53",
+     "5170.59",
+     "5563.22",
+     "6096.68",
+     "6194.02"
+    ],
+    "P 15": [
+     null,
+     "5132.29",
+     "5293.23",
+     "5695.60",
+     "6177.16",
+     "6361.06"
+    ],
+    "P 16": [
+     null,
+     "5240.04",
+     "5415.90",
+     "5983.76",
+     "6645.71",
+     "6937.70"
+    ]
+   }
+  }
+ ]
+}

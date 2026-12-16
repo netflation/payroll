@@ -1,0 +1,49 @@
+{
+ "schema": "netflation.payroll.income-tax-result/1",
+ "engineVersion": "0.10.0",
+ "rulesetId": "de-2026-01",
+ "year": 2026,
+ "preview": false,
+ "joint": false,
+ "fifthRule": "REMAINING_INCOME",
+ "taxableIncome": "37086.00",
+ "extraordinaryIncome": "50000.00",
+ "progressionIncome": "0.00",
+ "zve": "87086.00",
+ "fromWages": {
+  "pauschbetragOnWages": "1230.00",
+  "pauschbetragOnExtraordinary": "0.00",
+  "pauschbetragOnReplacement": "0.00",
+  "sonderausgabenPauschbetrag": "36.00",
+  "pensionDeduction": "4464.00",
+  "basicDeduction": "5184.00",
+  "otherDeduction": "0.00",
+  "vorsorgeDeduction": "9648.00"
+ },
+ "assessed": {
+  "incomeTax": "22491.00",
+  "solidaritaetszuschlag": "254.77",
+  "kirchensteuer": "0.00",
+  "total": "22745.77"
+ },
+ "withoutExtraordinary": {
+  "incomeTax": "6301.00",
+  "solidaritaetszuschlag": "0.00",
+  "kirchensteuer": "0.00",
+  "total": "6301.00"
+ },
+ "extraordinaryShare": {
+  "incomeTax": "16190.00",
+  "solidaritaetszuschlag": "254.77",
+  "kirchensteuer": "0.00",
+  "total": "16444.77"
+ },
+ "withoutFifthRule": {
+  "incomeTax": "25440.00",
+  "solidaritaetszuschlag": "605.71",
+  "kirchensteuer": "0.00",
+  "total": "26045.71"
+ },
+ "specialRateRemaining": null,
+ "specialRateWithFifth": null
+}

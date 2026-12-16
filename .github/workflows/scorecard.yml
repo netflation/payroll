@@ -1,0 +1,37 @@
+# OpenSSF Scorecard, on demand only (Actions → Scorecard → Run workflow): the repository's supply-chain checks, scored 0 to
+# 10, printed in the run's log. Nothing is published and nothing is written to the repository.
+# https://github.com/ossf/scorecard
+
+name: Scorecard
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scorecard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      checks: read
+      issues: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5 # v2.6.0
+        with:
+          results_file: scorecard.json
+          results_format: json
+          publish_results: false
+
+      - name: The score
+        run: |
+          jq -r '"Score: \(.score) / 10 (Scorecard \(.scorecard.version), commit \(.repo.commit))"' scorecard.json
+          jq -r '.checks[] | "\(.score)\t\(.name)\t\(.reason)"' scorecard.json | sort -n

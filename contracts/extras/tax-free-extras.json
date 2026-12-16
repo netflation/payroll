@@ -1,0 +1,510 @@
+{
+ "schema": "netflation.payroll.tax-free-extras/2",
+ "note": "The legal limits of the extras an employer can give on top of the pay, one record per extra and calendar year. A record names the extra (a stable id), its official term and legal basis (`source`: the document that states it), its limit (`kind`: a Freigrenze, where one cent more makes the whole amount pay; a Freibetrag, where only the rest is pay; withoutProof, a flat-rate amount without proof of the cost that stays at the flat rate above it with proof; mealValuation, the highest value of a meal subsidy still valued at the Sachbezugswert, `mealValue` plus `topUp`; none; `per`: the period of the amounts, a month, a year or one meal; `spouse` and `perChild` add to a year's amount by the salary's data), what the employer's flat-rate Lohnsteuer of § 40 Abs. 2 EStG applies to (`flatRate`: none, the whole amount, or a meal's Sachbezugswert) and an `example` amount where there is no limit (the Deutschlandticket's price, marked as an example, never a limit). Every value is a decimal string (Money.parse, never Double) read back from its source; mealValue is a thirtieth of the SvEV's monthly lunch value, to two places. 2027: the meal value is promulgated (BGBl. 2026 I Nr. 324) and the Deutschlandticket's price announced; every other 2027 value is the law in force at retrieval (EStG, the LStR 2023 in the Lohnsteuer-Handbuch 2026), pending the Jahressteuergesetz 2026.",
+ "years": [
+  {
+   "year": 2025,
+   "flatTaxRate": {
+    "value": "0.25",
+    "source": "bmf-lsth-2025-par40"
+   },
+   "solidarityRate": {
+    "value": "0.055",
+    "source": "solzg-par4-current"
+   },
+   "extras": [
+    {
+     "id": "voucher",
+     "term": "Sachbezüge, auch Gutscheine und Geldkarten",
+     "basis": "§ 8 Abs. 2 Satz 11 EStG",
+     "source": "bmf-lsth-2025-par8",
+     "limit": {
+      "kind": "freigrenze",
+      "per": "month",
+      "amount": {
+       "value": "50.00",
+       "source": "bmf-lsth-2025-par8"
+      }
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "meals",
+     "term": "Arbeitstägliche Zuschüsse zu Mahlzeiten (Essenmarken)",
+     "basis": "R 8.1 Abs. 7 Nr. 4 LStR, § 2 SvEV, § 40 Abs. 2 Satz 1 Nr. 1 EStG",
+     "source": "bmf-lsth-2025-par8",
+     "limit": {
+      "kind": "mealValuation",
+      "per": "meal",
+      "mealValue": {
+       "value": "4.40",
+       "source": "bgbl-2024-i-394-svev-2025"
+      },
+      "topUp": {
+       "value": "3.10",
+       "source": "bmf-lsth-2025-par8"
+      },
+      "countWithoutTracking": {
+       "value": "15",
+       "source": "bmf-lsth-2025-par8"
+      }
+     },
+     "flatRate": "mealValue"
+    },
+    {
+     "id": "jobticket",
+     "term": "Zuschüsse und Sachbezüge für Fahrten im öffentlichen Personennahverkehr",
+     "basis": "§ 3 Nr. 15 EStG",
+     "source": "bmf-lsth-2025-par3",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "example": {
+      "what": "Deutschlandticket",
+      "value": "58.00",
+      "source": "bahn-deutschlandticket-2025"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "internet",
+     "term": "Zuschüsse für die Internetnutzung",
+     "basis": "§ 40 Abs. 2 Satz 1 Nr. 5 EStG, R 40.2 Abs. 5 LStR",
+     "source": "bmf-lsth-2025-par40",
+     "limit": {
+      "kind": "withoutProof",
+      "per": "month",
+      "amount": {
+       "value": "50.00",
+       "source": "bmf-lsth-2025-par40"
+      }
+     },
+     "flatRate": "amount"
+    },
+    {
+     "id": "health",
+     "term": "Leistungen zur Gesundheitsförderung in Betrieben",
+     "basis": "§ 3 Nr. 34 EStG",
+     "source": "bmf-lsth-2025-par3",
+     "limit": {
+      "kind": "freibetrag",
+      "per": "year",
+      "amount": {
+       "value": "600.00",
+       "source": "bmf-lsth-2025-par3"
+      }
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "kita",
+     "term": "Leistungen zur Unterbringung und Betreuung von nicht schulpflichtigen Kindern",
+     "basis": "§ 3 Nr. 33 EStG",
+     "source": "bmf-lsth-2025-par3",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "recreation",
+     "term": "Erholungsbeihilfen",
+     "basis": "§ 40 Abs. 2 Satz 1 Nr. 3 EStG",
+     "source": "bmf-lsth-2025-par40",
+     "limit": {
+      "kind": "freigrenze",
+      "per": "year",
+      "amount": {
+       "value": "156.00",
+       "source": "bmf-lsth-2025-par40"
+      },
+      "spouse": {
+       "value": "104.00",
+       "source": "bmf-lsth-2025-par40"
+      },
+      "perChild": {
+       "value": "52.00",
+       "source": "bmf-lsth-2025-par40"
+      }
+     },
+     "flatRate": "amount"
+    },
+    {
+     "id": "charging",
+     "term": "Elektrisches Aufladen eines Elektrofahrzeugs im Betrieb des Arbeitgebers",
+     "basis": "§ 3 Nr. 46 EStG",
+     "source": "bmf-lsth-2025-par3",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "devices",
+     "term": "Private Nutzung betrieblicher Datenverarbeitungs- und Telekommunikationsgeräte",
+     "basis": "§ 3 Nr. 45 EStG",
+     "source": "bmf-lsth-2025-par3",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "discount",
+     "term": "Rabattfreibetrag",
+     "basis": "§ 8 Abs. 3 Satz 2 EStG",
+     "source": "bmf-lsth-2025-par8",
+     "limit": {
+      "kind": "freibetrag",
+      "per": "year",
+      "amount": {
+       "value": "1080.00",
+       "source": "bmf-lsth-2025-par8"
+      }
+     },
+     "flatRate": "none"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "flatTaxRate": {
+    "value": "0.25",
+    "source": "estg-par40-current"
+   },
+   "solidarityRate": {
+    "value": "0.055",
+    "source": "solzg-par4-current"
+   },
+   "extras": [
+    {
+     "id": "voucher",
+     "term": "Sachbezüge, auch Gutscheine und Geldkarten",
+     "basis": "§ 8 Abs. 2 Satz 11 EStG",
+     "source": "estg-par8-current",
+     "limit": {
+      "kind": "freigrenze",
+      "per": "month",
+      "amount": {
+       "value": "50.00",
+       "source": "estg-par8-current"
+      }
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "meals",
+     "term": "Arbeitstägliche Zuschüsse zu Mahlzeiten (Essenmarken)",
+     "basis": "R 8.1 Abs. 7 Nr. 4 LStR, § 2 SvEV, § 40 Abs. 2 Satz 1 Nr. 1 EStG",
+     "source": "bmf-lsth-2026-r-8-1-7",
+     "limit": {
+      "kind": "mealValuation",
+      "per": "meal",
+      "mealValue": {
+       "value": "4.57",
+       "source": "svev-par2-current"
+      },
+      "topUp": {
+       "value": "3.10",
+       "source": "bmf-lsth-2026-r-8-1-7"
+      },
+      "countWithoutTracking": {
+       "value": "15",
+       "source": "bmf-lsth-2026-r-8-1-7"
+      }
+     },
+     "flatRate": "mealValue"
+    },
+    {
+     "id": "jobticket",
+     "term": "Zuschüsse und Sachbezüge für Fahrten im öffentlichen Personennahverkehr",
+     "basis": "§ 3 Nr. 15 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "example": {
+      "what": "Deutschlandticket",
+      "value": "63.00",
+      "source": "bahn-deutschlandticket-jobticket-2026"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "internet",
+     "term": "Zuschüsse für die Internetnutzung",
+     "basis": "§ 40 Abs. 2 Satz 1 Nr. 5 EStG, R 40.2 Abs. 5 LStR",
+     "source": "bmf-lsth-2026-r-40-2",
+     "limit": {
+      "kind": "withoutProof",
+      "per": "month",
+      "amount": {
+       "value": "50.00",
+       "source": "bmf-lsth-2026-r-40-2"
+      }
+     },
+     "flatRate": "amount"
+    },
+    {
+     "id": "health",
+     "term": "Leistungen zur Gesundheitsförderung in Betrieben",
+     "basis": "§ 3 Nr. 34 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "freibetrag",
+      "per": "year",
+      "amount": {
+       "value": "600.00",
+       "source": "estg-par3-current"
+      }
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "kita",
+     "term": "Leistungen zur Unterbringung und Betreuung von nicht schulpflichtigen Kindern",
+     "basis": "§ 3 Nr. 33 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "recreation",
+     "term": "Erholungsbeihilfen",
+     "basis": "§ 40 Abs. 2 Satz 1 Nr. 3 EStG",
+     "source": "estg-par40-current",
+     "limit": {
+      "kind": "freigrenze",
+      "per": "year",
+      "amount": {
+       "value": "156.00",
+       "source": "estg-par40-current"
+      },
+      "spouse": {
+       "value": "104.00",
+       "source": "estg-par40-current"
+      },
+      "perChild": {
+       "value": "52.00",
+       "source": "estg-par40-current"
+      }
+     },
+     "flatRate": "amount"
+    },
+    {
+     "id": "charging",
+     "term": "Elektrisches Aufladen eines Elektrofahrzeugs im Betrieb des Arbeitgebers",
+     "basis": "§ 3 Nr. 46 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "devices",
+     "term": "Private Nutzung betrieblicher Datenverarbeitungs- und Telekommunikationsgeräte",
+     "basis": "§ 3 Nr. 45 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "discount",
+     "term": "Rabattfreibetrag",
+     "basis": "§ 8 Abs. 3 Satz 2 EStG",
+     "source": "estg-par8-current",
+     "limit": {
+      "kind": "freibetrag",
+      "per": "year",
+      "amount": {
+       "value": "1080.00",
+       "source": "estg-par8-current"
+      }
+     },
+     "flatRate": "none"
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "flatTaxRate": {
+    "value": "0.25",
+    "source": "estg-par40-current"
+   },
+   "solidarityRate": {
+    "value": "0.055",
+    "source": "solzg-par4-current"
+   },
+   "extras": [
+    {
+     "id": "voucher",
+     "term": "Sachbezüge, auch Gutscheine und Geldkarten",
+     "basis": "§ 8 Abs. 2 Satz 11 EStG",
+     "source": "estg-par8-current",
+     "limit": {
+      "kind": "freigrenze",
+      "per": "month",
+      "amount": {
+       "value": "50.00",
+       "source": "estg-par8-current"
+      }
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "meals",
+     "term": "Arbeitstägliche Zuschüsse zu Mahlzeiten (Essenmarken)",
+     "basis": "R 8.1 Abs. 7 Nr. 4 LStR, § 2 SvEV, § 40 Abs. 2 Satz 1 Nr. 1 EStG",
+     "source": "bmf-lsth-2026-r-8-1-7",
+     "limit": {
+      "kind": "mealValuation",
+      "per": "meal",
+      "mealValue": {
+       "value": "4.70",
+       "source": "bgbl-2026-i-324-svev-2027"
+      },
+      "topUp": {
+       "value": "3.10",
+       "source": "bmf-lsth-2026-r-8-1-7"
+      },
+      "countWithoutTracking": {
+       "value": "15",
+       "source": "bmf-lsth-2026-r-8-1-7"
+      }
+     },
+     "flatRate": "mealValue"
+    },
+    {
+     "id": "jobticket",
+     "term": "Zuschüsse und Sachbezüge für Fahrten im öffentlichen Personennahverkehr",
+     "basis": "§ 3 Nr. 15 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "example": {
+      "what": "Deutschlandticket",
+      "value": "66.80",
+      "source": "bahn-deutschlandticket-jobticket-2026"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "internet",
+     "term": "Zuschüsse für die Internetnutzung",
+     "basis": "§ 40 Abs. 2 Satz 1 Nr. 5 EStG, R 40.2 Abs. 5 LStR",
+     "source": "bmf-lsth-2026-r-40-2",
+     "limit": {
+      "kind": "withoutProof",
+      "per": "month",
+      "amount": {
+       "value": "50.00",
+       "source": "bmf-lsth-2026-r-40-2"
+      }
+     },
+     "flatRate": "amount"
+    },
+    {
+     "id": "health",
+     "term": "Leistungen zur Gesundheitsförderung in Betrieben",
+     "basis": "§ 3 Nr. 34 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "freibetrag",
+      "per": "year",
+      "amount": {
+       "value": "600.00",
+       "source": "estg-par3-current"
+      }
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "kita",
+     "term": "Leistungen zur Unterbringung und Betreuung von nicht schulpflichtigen Kindern",
+     "basis": "§ 3 Nr. 33 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "recreation",
+     "term": "Erholungsbeihilfen",
+     "basis": "§ 40 Abs. 2 Satz 1 Nr. 3 EStG",
+     "source": "estg-par40-current",
+     "limit": {
+      "kind": "freigrenze",
+      "per": "year",
+      "amount": {
+       "value": "156.00",
+       "source": "estg-par40-current"
+      },
+      "spouse": {
+       "value": "104.00",
+       "source": "estg-par40-current"
+      },
+      "perChild": {
+       "value": "52.00",
+       "source": "estg-par40-current"
+      }
+     },
+     "flatRate": "amount"
+    },
+    {
+     "id": "charging",
+     "term": "Elektrisches Aufladen eines Elektrofahrzeugs im Betrieb des Arbeitgebers",
+     "basis": "§ 3 Nr. 46 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "devices",
+     "term": "Private Nutzung betrieblicher Datenverarbeitungs- und Telekommunikationsgeräte",
+     "basis": "§ 3 Nr. 45 EStG",
+     "source": "estg-par3-current",
+     "limit": {
+      "kind": "none",
+      "per": "month"
+     },
+     "flatRate": "none"
+    },
+    {
+     "id": "discount",
+     "term": "Rabattfreibetrag",
+     "basis": "§ 8 Abs. 3 Satz 2 EStG",
+     "source": "estg-par8-current",
+     "limit": {
+      "kind": "freibetrag",
+      "per": "year",
+      "amount": {
+       "value": "1080.00",
+       "source": "estg-par8-current"
+      }
+     },
+     "flatRate": "none"
+    }
+   ]
+  }
+ ]
+}

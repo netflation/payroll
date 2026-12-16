@@ -1,0 +1,13 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-06",
+ "monthlyGross": "4203.56",
+ "taxClass": "I",
+ "bundesland": "NW",
+ "zusatzversorgung": {
+  "kasse": "vbl-west",
+  "rates": {
+   "employerUmlage": "0.0549"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "netflation.payroll.zusatzversorgung-kasse/1",
+ "id": "bvk-zvk",
+ "name": "Zusatzversorgungskasse der bayerischen Gemeinden (Bayerische Versorgungskammer), Abrechnungsverband I",
+ "shortName": "BVK ZVK",
+ "region": "WEST",
+ "oracleId": "BVK",
+ "svevAddition": true,
+ "description": "Municipal employers in Bayern and the Pfalz. Mixed financing: an employer Umlage of 3.75 % (§ 3 Nr. 56 EStG) and an employer Zusatzbeitrag to the capital-funded part (§ 3 Nr. 63 EStG); no employee share.",
+ "review": {
+  "status": "self-reviewed",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "periods": [
+  {
+   "from": "2025-01",
+   "to": "2025-12",
+   "employerUmlage": "0.0375",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0376",
+   "employeeCapital": "0",
+   "employerLevy": "0.0024",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "lff-zv-2025-2026",
+    "bvk-zvk-geschaeftsbericht-2023"
+   ]
+  },
+  {
+   "from": "2026-01",
+   "to": "2026-12",
+   "employerUmlage": "0.0375",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0400",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "lff-zv-2025-2026",
+    "bvk-zvk-geschaeftsbericht-2023"
+   ]
+  },
+  {
+   "from": "2027-01",
+   "to": "2027-12",
+   "employerUmlage": "0.0375",
+   "employeeUmlage": "0",
+   "employerCapital": "0.0400",
+   "employeeCapital": "0",
+   "employerLevy": "0",
+   "flatTaxLimitMonthly": "89.48",
+   "sources": [
+    "lff-zv-2026-2027"
+   ]
+  }
+ ]
+}

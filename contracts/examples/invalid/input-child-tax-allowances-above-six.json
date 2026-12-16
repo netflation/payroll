@@ -1,0 +1,9 @@
+{
+ "schema": "netflation.payroll.salary-input/3",
+ "period": "2026-03",
+ "monthlyGross": "3800.00",
+ "taxClass": "II",
+ "bundesland": "NW",
+ "childrenCount": 1,
+ "childTaxAllowances": "6.5"
+}

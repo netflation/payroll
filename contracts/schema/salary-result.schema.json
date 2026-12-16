@@ -1,0 +1,503 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://netflation.com/contracts/salary-result/3",
+ "title": "Netflation salary result, version 3",
+ "description": "Result of an employee calculation. Every amount is a decimal string in EUR with exactly two decimals; rates are decimal strings. grossMonthly is the cash gross (including a distributed one-time payment); netMonthly = grossMonthly - taxes.total - social.total - bAV - VwL employee share - net deductions - zusatzversorgung.employee. Stored snapshots keep engineVersion and rulesetId so history is never silently recalculated. oneOffs holds the non-distributed one-time payments of the year, one entry per month in which one is paid, in month order, each calculated in its month. Version 1 and 2 documents (at most one `oneOff`, calculated in the calculation month) remain readable; the codec needs that month from the input.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "engineVersion",
+  "rulesetId",
+  "grossMonthly",
+  "netMonthly",
+  "taxes",
+  "social"
+ ],
+ "properties": {
+  "schema": {
+   "const": "netflation.payroll.salary-result/3"
+  },
+  "engineVersion": {
+   "type": "string",
+   "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+  },
+  "rulesetId": {
+   "type": "string",
+   "pattern": "^de-[0-9]{4}-(0[1-9]|1[0-2])$"
+  },
+  "grossMonthly": {
+   "$ref": "#/$defs/money"
+  },
+  "netMonthly": {
+   "$ref": "#/$defs/signedMoney",
+   "description": "Below zero when the deductions from the net pay (net deductions, a company car's charge) exceed it."
+  },
+  "taxes": {
+   "$ref": "#/$defs/taxes"
+  },
+  "social": {
+   "$ref": "#/$defs/social"
+  },
+  "benefits": {
+   "description": "Amounts behind benefits; null entries did not apply.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [],
+   "properties": {
+    "companyCar": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "companyBike": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "nonCashBenefit": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "pensionContribution": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "vwlEmployerShare": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "vwlEmployeeShare": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "netDeductions": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "distributedOneOff": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "privateHealthNet": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "companyCarContribution": {
+     "description": "What the employee pays per month for the company car (benefits.companyCar.employeeContribution of the input, the Nutzungsentgelt), the whole amount: it has lowered companyCar (never below zero) and is withheld from the net pay. Absent without one, and in results written before the engine took it off the net.",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "oneOffs": {
+   "description": "The one-time payments of each month in which one is paid, in month order: tax and contributions on them alone, in the program and rates of that month, after the payments of the earlier months.",
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/oneOff"
+   },
+   "default": []
+  },
+  "employer": {
+   "description": "Employer shares of the contributions; null for a Minijob.",
+   "oneOf": [
+    {
+     "$ref": "#/$defs/employer"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "zusatzversorgung": {
+   "description": "The month's Zusatzversorgung; absent when the input has none. Its employee share is part of the deductions, its employerTotal part of the employer's cost.",
+   "oneOf": [
+    {
+     "$ref": "#/$defs/zusatzversorgung"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "employerCost": {
+   "description": "Derived, for readers (checked against the parts on reading): at least what the job costs the employer, without the Umlagen U1, U2 and U3 (the Insolvenzgeldumlage), which vary by Kasse and are not modelled. monthly: the gross, the employer's VwL share, its shares of the contributions and its Zusatzversorgung. yearly: twelve times monthly plus each one-time payment with the employer's shares and Zusatzversorgung on it; null when a payment's shares are not known. Absent without an employer side (a Minijob).",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "monthly",
+    "yearly"
+   ],
+   "properties": {
+    "monthly": {
+     "$ref": "#/$defs/money"
+    },
+    "yearly": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "$defs": {
+  "money": {
+   "type": "string",
+   "pattern": "^(0|[1-9][0-9]{0,9})\\.[0-9]{2}$"
+  },
+  "rate": {
+   "type": "string",
+   "pattern": "^0(\\.[0-9]{1,10})?$"
+  },
+  "item": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "amount",
+    "nominalRate",
+    "ceilingReached",
+    "cappedSalary"
+   ],
+   "properties": {
+    "amount": {
+     "$ref": "#/$defs/money"
+    },
+    "nominalRate": {
+     "$ref": "#/$defs/rate"
+    },
+    "ceilingReached": {
+     "type": "boolean"
+    },
+    "cappedSalary": {
+     "description": "Monthly ceiling that applied; null when the ceiling was not reached.",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "taxes": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "lohnsteuer",
+    "solidaritaetszuschlag",
+    "kirchensteuer",
+    "kirchensteuerBasis",
+    "total"
+   ],
+   "properties": {
+    "lohnsteuer": {
+     "$ref": "#/$defs/money"
+    },
+    "solidaritaetszuschlag": {
+     "$ref": "#/$defs/money"
+    },
+    "kirchensteuer": {
+     "$ref": "#/$defs/money"
+    },
+    "kirchensteuerBasis": {
+     "description": "Church-tax assessment base from the PAP (BK); zero when not a church member.",
+     "$ref": "#/$defs/money"
+    },
+    "total": {
+     "description": "Lohnsteuer + Soli + Kirchensteuer.",
+     "$ref": "#/$defs/money"
+    }
+   }
+  },
+  "social": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "health",
+    "pension",
+    "unemployment",
+    "care",
+    "total"
+   ],
+   "properties": {
+    "health": {
+     "$ref": "#/$defs/item"
+    },
+    "pension": {
+     "$ref": "#/$defs/item"
+    },
+    "unemployment": {
+     "$ref": "#/$defs/item"
+    },
+    "care": {
+     "$ref": "#/$defs/item"
+    },
+    "total": {
+     "$ref": "#/$defs/money"
+    }
+   }
+  },
+  "oneOff": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "month",
+    "gross",
+    "taxes",
+    "social",
+    "net"
+   ],
+   "properties": {
+    "month": {
+     "description": "Month of the calculation year, 1 to 12.",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "gross": {
+     "$ref": "#/$defs/money"
+    },
+    "taxes": {
+     "$ref": "#/$defs/taxes"
+    },
+    "social": {
+     "$ref": "#/$defs/social"
+    },
+    "net": {
+     "$ref": "#/$defs/money"
+    },
+    "zusatzversorgung": {
+     "description": "The Zusatzversorgung on the month's payments; absent when there is none. The net is after its employee share.",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/zusatzversorgung"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "employer": {
+     "description": "The employer's shares of the contributions on the payments, with the month's rules on the same bases (hand-derived from the statutory rates; no outside calculator shows them). Absent in results written before engine 0.4.0.",
+     "$ref": "#/$defs/employer"
+    },
+    "previousYear": {
+     "description": "Present and true when the Märzklausel (§ 23a Abs. 4 SGB IV) charged the payments of this month of January to March to December of the previous year: the contributions are that year's, on its ceilings and rates; the tax is this month's. Absent otherwise (and in results written before engine 0.5.0).",
+     "const": true
+    }
+   }
+  },
+  "employer": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "health",
+    "pension",
+    "unemployment",
+    "care",
+    "total"
+   ],
+   "properties": {
+    "health": {
+     "$ref": "#/$defs/money"
+    },
+    "pension": {
+     "$ref": "#/$defs/money"
+    },
+    "unemployment": {
+     "$ref": "#/$defs/money"
+    },
+    "care": {
+     "$ref": "#/$defs/money"
+    },
+    "total": {
+     "$ref": "#/$defs/money"
+    }
+   }
+  },
+  "signedMoney": {
+   "description": "Signed amount, two decimals.",
+   "type": "string",
+   "pattern": "^-?(0|[1-9][0-9]{0,9})\\.[0-9]{2}$"
+  },
+  "zusatzversorgung": {
+   "description": "The Zusatzversorgung of a month or of a month's one-time payments, in EUR. The codec checks employee, employerTotal and capitalTaxable against their parts, and that the three parts of the employer Umlage add up.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "kasse",
+    "base",
+    "employeeUmlage",
+    "employeeCapital",
+    "employee",
+    "employerUmlage",
+    "employerCapital",
+    "employerLevy",
+    "employerFlatTax",
+    "employerTotal",
+    "umlageTaxFree",
+    "umlageFlatTaxed",
+    "umlageTaxable",
+    "capitalTaxFree",
+    "capitalContributionFree",
+    "capitalTaxable",
+    "svevAddition",
+    "taxableChange",
+    "contributionBaseChange"
+   ],
+   "properties": {
+    "kasse": {
+     "description": "The Kasse id, or null for rates entered by hand.",
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "base": {
+     "$ref": "#/$defs/money",
+     "description": "The zusatzversorgungspflichtiges Entgelt the rates apply to."
+    },
+    "employeeUmlage": {
+     "$ref": "#/$defs/money",
+     "description": "Employee Umlage-Beitrag."
+    },
+    "employeeCapital": {
+     "$ref": "#/$defs/money",
+     "description": "Employee contribution to the capital-funded part."
+    },
+    "employee": {
+     "$ref": "#/$defs/money",
+     "description": "What comes off the net: employeeUmlage plus employeeCapital."
+    },
+    "employerUmlage": {
+     "$ref": "#/$defs/money",
+     "description": "Employer Umlage."
+    },
+    "employerCapital": {
+     "$ref": "#/$defs/money",
+     "description": "Employer contribution to the capital-funded part."
+    },
+    "employerLevy": {
+     "description": "Sanierungsgeld and similar; null when the Kasse has no single rate.",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "employerFlatTax": {
+     "$ref": "#/$defs/money",
+     "description": "The employer's flat tax on umlageFlatTaxed: 20 % and the Soli on it (no church tax)."
+    },
+    "employerTotal": {
+     "$ref": "#/$defs/money",
+     "description": "Umlage, capital share, levy and flat tax of the employer."
+    },
+    "umlageTaxFree": {
+     "$ref": "#/$defs/money",
+     "description": "The employer Umlage tax-free under para 3 Nr. 56 EStG."
+    },
+    "umlageFlatTaxed": {
+     "$ref": "#/$defs/money",
+     "description": "The employer Umlage flat-taxed by the employer under para 40b EStG."
+    },
+    "umlageTaxable": {
+     "$ref": "#/$defs/money",
+     "description": "The employer Umlage that is taxable pay."
+    },
+    "capitalTaxFree": {
+     "$ref": "#/$defs/money",
+     "description": "Both capital shares, the part tax-free under para 3 Nr. 63 EStG."
+    },
+    "capitalContributionFree": {
+     "$ref": "#/$defs/money",
+     "description": "Of capitalTaxFree, the part free of contributions (para 1 (1) Satz 1 Nr. 9 SvEV)."
+    },
+    "capitalTaxable": {
+     "$ref": "#/$defs/money",
+     "description": "Both capital shares less capitalTaxFree."
+    },
+    "svevAddition": {
+     "$ref": "#/$defs/money",
+     "description": "What para 1 (1) Satz 3 and 4 SvEV add to the contribution base."
+    },
+    "taxableChange": {
+     "$ref": "#/$defs/signedMoney",
+     "description": "What the Zusatzversorgung adds to the taxable pay; negative when tax-free employee capital shares take it down."
+    },
+    "contributionBaseChange": {
+     "$ref": "#/$defs/signedMoney",
+     "description": "What it adds to the contribution base."
+    }
+   }
+  }
+ }
+}

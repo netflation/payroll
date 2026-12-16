@@ -1,0 +1,87 @@
+{
+ "schema": "netflation.payroll.ruleset/1",
+ "id": "de-2024-12",
+ "year": 2024,
+ "validFromMonth": 12,
+ "status": "enacted",
+ "review": {
+  "status": "self-reviewed",
+  "reviewer": "Netflation, self-review (not an independent person)",
+  "note": "Checked against the official sources named here by the author of the change, not by an independent person."
+ },
+ "pap": {
+  "programYear": 2024,
+  "program": "Lohnsteuer2024Dezember",
+  "source": "Lohnsteuer2024Dezember.xml (the BMF's PAP XML)",
+  "sha256": "8cb8a5e00ede0d30a986e8874e4cc4db8d2ef80504c7135cc39fbee5a9d73282"
+ },
+ "social": {
+  "healthRate": "0.073",
+  "healthAdditionalRate": "0.0085",
+  "healthBbgAnnual": "62100",
+  "healthJaegAnnual": "69300",
+  "healthJaegSpecialAnnual": "62100",
+  "pensionRate": "0.093",
+  "pensionBbgAnnual": "90600",
+  "pensionBbgAnnualEast": "89400",
+  "unemploymentRate": "0.013",
+  "careRate": "0.017",
+  "careChildlessRate": "0.006",
+  "careSachsenSurcharge": "0.005",
+  "careChildDiscountRate": "0.0025",
+  "careChildDiscountMaxChildren": "4",
+  "pensionAverageEarningsAnnual": "45358",
+  "pensionAverageEarningsFinalAnnual": "47085",
+  "pensionEastConversion": "1.014",
+  "healthReducedRate": "0.07",
+  "bezugsgroesseMonthly": "3535"
+ },
+ "sources": [
+  {
+   "what": "PAP (Lohnsteuer, Soli, VSP, church-tax basis), BMF Programmablaufplan 2024 with the letters of 23.2.2024 and 18.10.2024",
+   "url": "https://www.bundesfinanzministerium.de/Datenportal/Daten/frei-nutzbare-produkte/Anwendungen/Programmablaufplan-2024/Programmablaufplan-2024.html"
+  },
+  {
+   "what": "Sozialversicherungs-Rechengrößenverordnung 2024 (ceilings West and Ost, health ceiling, provisional Durchschnittsentgelt)",
+   "url": "https://www.gesetze-im-internet.de/svbezgrv_2024/SVBezGrV_2024.pdf"
+  },
+  {
+   "what": "Average Zusatzbeitrag 2024 (1.7 %), BMG notice BAnz AT 31.10.2023 B3",
+   "url": "https://www.bundesanzeiger.de/pub/publication/lv5eHoYhOm7Elp1EaWa/content/lv5eHoYhOm7Elp1EaWa/BAnz%20AT%2031.10.2023%20B3.pdf"
+  },
+  {
+   "what": "Minijob limit 538 EUR from 2024-01-01, Geringfügigkeits-Richtlinien (Spitzenverband, 14.12.2023)",
+   "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Rundschreiben/rundschreiben.html"
+  },
+  {
+   "what": "Care insurance rates and child discount (PUEG, BGBl. 2023 I Nr. 155; Kreditzweitmarktförderungsgesetz for the PAP)",
+   "url": "https://www.recht.bund.de/bgbl/1/2023/155/regelungstext.pdf"
+  },
+  {
+   "what": "Vorlaeufiges Durchschnittsentgelt der Rentenversicherung (para 69 Abs. 2 Satz 1 Nr. 2 SGB VI), Sozialversicherungsrechengroessen-Verordnung 2024",
+   "url": "https://www.gesetze-im-internet.de/svbezgrv_2024/"
+  },
+  {
+   "what": "Durchschnittsentgelt 2024, final (para 69 Abs. 2 Satz 1 Nr. 1 SGB VI), Sozialversicherungsrechengroessen-Verordnung 2026; Anlage 1 SGB VI",
+   "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/"
+  },
+  {
+   "what": "Umrechnungswert 2024 for pay in the Beitrittsgebiet (para 256a SGB VI), Anlage 10 SGB VI",
+   "url": "https://www.gesetze-im-internet.de/sgb_6/anlage_10.html"
+  }
+ ],
+ "note": "December 2024. The PAP of the BMF letter of 18.10.2024 assumes the draft law on the tax-free minimum of subsistence 2024 is passed as drafted and catches up the relief in this month. Social-insurance values as in de-2024-01.",
+ "employment": {
+  "minijobThresholdMonthly": "538",
+  "minijobPensionMinBaseMonthly": "175",
+  "minijobEmployerPensionRate": "0.15",
+  "uebergangsbereichUpperMonthly": "2000",
+  "uebergangsbereichFactor": "0.6846",
+  "uebergangsbereichMethod": "twoBases",
+  "azubiSvExemptionMonthly": "325",
+  "bavTaxFreeShareOfPensionBbg": "0.08",
+  "bavSvFreeShareOfPensionBbg": "0.04",
+  "werkstudentWeeklyHoursLimit": "20"
+ },
+ "employmentNote": "Minijob limit 538 EUR: Geringfügigkeits-Richtlinien 14.12.2023 (tier T2). Übergangsbereich 2,000 EUR from 2023 (T2). Factor F 0.6846 is 28 % / 40.9 % (18.6 RV + 14.6 KV + 1.7 average Zusatzbeitrag + 3.4 PV + 2.6 ALV) and agrees with a BMAS notice quoted by summaries; the notice itself is not archived (T3/T4). bAV shares 8 %/4 % and the Azubi limit 325 EUR: law text, earlier versions not archived (T4). Minijob pension insurance (para 163 (8), para 168 (1) Nr. 1b SGB VI; Geringfügigkeits-Richtlinien): the employer pays 15 % of the pay, the employee the rest of the pension rate on at least 175 EUR a month (3.6 % of the pay), unless exempted on request."
+}
