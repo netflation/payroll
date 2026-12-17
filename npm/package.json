@@ -1,6 +1,6 @@
 {
   "name": "@netflation/payroll",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "German gross-to-net payroll engine (Brutto-Netto): wage tax from the BMF's program, solidarity surcharge, church tax, social contributions, Wunschnetto and TVöD. JSON in and out, amounts as decimal strings.",
   "type": "module",
   "sideEffects": false,
