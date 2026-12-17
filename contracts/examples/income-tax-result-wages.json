@@ -1,6 +1,6 @@
 {
  "schema": "netflation.payroll.income-tax-result/1",
- "engineVersion": "0.10.0",
+ "engineVersion": "0.10.1",
  "rulesetId": "de-2026-01",
  "year": 2026,
  "preview": false,
