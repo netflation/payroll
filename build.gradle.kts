@@ -58,13 +58,17 @@ kotlin {
     }
 }
 
-// Mocha (pinned by the Kotlin plugin) pulls in vulnerable transitive packages (known
-// advisories). They only run in the JS test task, never in a shipped app. Drop these
-// pins once the Kotlin plugin ships a Mocha that depends on the fixed versions.
+// Mocha 11 (pinned by the Kotlin plugin) pulls in vulnerable transitive packages. They only run in the JS test task,
+// never in a shipped app. glob 14 asks for minimatch 11 itself and needs no cross-spawn. Drop these
+// pins once the Kotlin plugin ships a Mocha that depends on the fixed versions (Mocha 12 still asks for glob 13 and minimatch 10).
+val testToolPins = mapOf("serialize-javascript" to "7.1.4", "diff" to "8.0.3", "glob" to "14.0.9", "minimatch" to "11.0.10")
 rootProject.extensions.getByType<YarnRootExtension>().apply {
-    resolution("serialize-javascript", "7.0.5")
-    resolution("diff", "8.0.3")
+    testToolPins.forEach { (name, version) -> resolution(name, version) }
 }
+
+// The Kotlin plugin does not see these pins as an input: without this, a checkout with an older build folder keeps the old
+// versions, fails with "Lock file was changed", and the upgrade task it then suggests would write them back into the lock file.
+rootProject.tasks.matching { it.name == "rootPackageJson" }.configureEach { inputs.property("yarnResolutions", testToolPins) }
 
 // ---- The browser package ----
 //
